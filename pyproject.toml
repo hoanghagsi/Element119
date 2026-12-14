@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shesim"
+version = "1.0.0"
+description = "Pre-registered prediction of the 50Ti + 249Bk -> element 119 cross sections: calibration, prediction and decay-chain code"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Hong-Ha Nguyen" }]
+keywords = ["superheavy elements", "fusion-evaporation", "element 119", "Bayesian model averaging", "pre-registration"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Intended Audience :: Science/Research",
+]
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "dynesty>=2.1",
+    "pycatima>=1.9",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/hoanghagsi/Element119"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "slow: runs the prediction code (about 1 min)",
+    "external: needs the third-party tables of scripts/fetch_external.py",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

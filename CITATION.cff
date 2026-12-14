@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, data or prediction, please cite the paper and this repository."
+title: "Element119: pre-registered prediction of the 50Ti + 249Bk -> element 119 cross sections"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/hoanghagsi/Element119"
+doi: "10.5281/zenodo.25172608"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Hong-Ha"
+    affiliation: "GSI Helmholtzzentrum für Schwerionenforschung, Planckstr. 1, 64291 Darmstadt, Germany"
+keywords:
+  - superheavy elements
+  - element 119
+  - fusion-evaporation cross sections
+  - Bayesian calibration
+  - Bayesian model averaging
+  - pre-registration
+preferred-citation:
+  type: article
+  title: "Pre-registered prediction of the 50Ti + 249Bk excitation function toward element 119"
+  authors:
+    - family-names: "Nguyen"
+      given-names: "Hong-Ha"
+  year: 2026
+  status: preprint
+  doi: "10.5281/zenodo.25172702"
+  publisher:
+    name: "Zenodo"

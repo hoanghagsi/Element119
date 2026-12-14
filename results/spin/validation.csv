@@ -1,0 +1,505 @@
+Z,A,cls,source,exp,tentative,pred,config,b2,gap1,match,match_win
+92,235,odd-A,WS+WS4,7/2-,False,1/2+,n:1/2+[631],0.2032,0.04545921970300604,False,True
+92,235,odd-A,WS+FRDM2012,7/2-,False,1/2+,n:1/2+[631],0.215,0.08004937153978253,False,True
+92,235,odd-A,WS+HFB-31,7/2-,False,1/2-,n:1/2-[761],0.27,0.005749130705494987,False,True
+92,235,odd-A,WS+BSkG3,7/2-,False,1/2+,n:1/2+[631],0.28,0.005655265467704229,False,True
+92,235,odd-A,HFB-31 table,7/2-,False,1/2+,,,,False,
+92,235,odd-A,BSkG3 table,7/2-,False,7/2-,,,,True,
+92,237,odd-A,WS+WS4,1/2+,False,7/2-,n:7/2-[743],0.2107,0.000731840658572458,False,True
+92,237,odd-A,WS+FRDM2012,1/2+,False,7/2-,n:7/2-[743],0.226,0.021277464156913006,False,True
+92,237,odd-A,WS+HFB-31,1/2+,False,1/2+,n:1/2+[631],0.28,0.00978387594620711,True,True
+92,237,odd-A,WS+BSkG3,1/2+,False,7/2-,n:7/2-[743],0.28,0.00336216881499829,False,True
+92,237,odd-A,HFB-31 table,1/2+,False,7/2-,,,,False,
+92,237,odd-A,BSkG3 table,1/2+,False,7/2-,,,,False,
+92,239,odd-A,WS+WS4,5/2+,False,5/2+,n:5/2+[622],0.2128,0.02936547075289353,True,True
+92,239,odd-A,WS+FRDM2012,5/2+,False,5/2+,n:5/2+[622],0.237,0.09854317018761105,True,True
+92,239,odd-A,WS+HFB-31,5/2+,False,1/2-,n:1/2-[770],0.27,0.010557333885195197,False,True
+92,239,odd-A,WS+BSkG3,5/2+,False,7/2-,n:7/2-[743],0.28,0.021121953187501874,False,True
+92,239,odd-A,HFB-31 table,5/2+,False,5/2+,,,,True,
+92,239,odd-A,BSkG3 table,5/2+,False,5/2+,,,,True,
+93,235,odd-A,WS+WS4,5/2+,False,5/2-,p:5/2-[523],0.2039,0.06560345818368218,False,True
+93,235,odd-A,WS+FRDM2012,5/2+,False,5/2+,p:5/2+[642],0.216,0.13823377517067104,True,True
+93,235,odd-A,WS+HFB-31,5/2+,False,5/2+,p:5/2+[642],0.27,0.3100343248178298,True,True
+93,235,odd-A,WS+BSkG3,5/2+,False,5/2+,p:5/2+[642],0.27,0.2808912929883428,True,True
+93,235,odd-A,HFB-31 table,5/2+,False,3/2+,,,,False,
+93,235,odd-A,BSkG3 table,5/2+,False,5/2-,,,,False,
+93,236,odd-odd,WS+WS4,6-,True,3-,p:5/2-[523] n:1/2+[631],0.2072,0.03198796363074474,False,True
+93,236,odd-odd,WS+FRDM2012,6-,True,2+,p:5/2+[642] n:1/2+[631],0.226,0.05906456912044522,False,True
+93,236,odd-odd,WS+HFB-31,6-,True,2-,p:5/2+[642] n:1/2-[761],0.28,0.00759498969771133,False,True
+93,236,odd-odd,WS+BSkG3,6-,True,2-,p:5/2+[642] n:1/2-[761],0.27,0.00730706785113,False,True
+93,236,odd-odd,HFB-31 table,6-,True,2-,,,,False,
+93,236,odd-odd,BSkG3 table,6-,True,1+,,,,False,
+93,237,odd-A,WS+WS4,5/2+,False,5/2-,p:5/2-[523],0.2108,0.05801923256347241,False,True
+93,237,odd-A,WS+FRDM2012,5/2+,False,5/2+,p:5/2+[642],0.226,0.0797578405874988,True,True
+93,237,odd-A,WS+HFB-31,5/2+,False,5/2+,p:5/2+[642],0.28,0.20524145019670548,True,True
+93,237,odd-A,WS+BSkG3,5/2+,False,5/2+,p:5/2+[642],0.28,0.21052098091697258,True,True
+93,237,odd-A,HFB-31 table,5/2+,False,3/2+,,,,False,
+93,237,odd-A,BSkG3 table,5/2+,False,5/2-,,,,False,
+93,238,odd-odd,WS+WS4,2+,False,1+,p:5/2-[523] n:7/2-[743],0.2149,0.0024961079058499758,False,True
+93,238,odd-odd,WS+FRDM2012,2+,False,6-,p:5/2+[642] n:7/2-[743],0.226,0.019081626148714892,False,True
+93,238,odd-odd,WS+HFB-31,2+,False,6-,p:5/2+[642] n:7/2-[743],0.28,0.005029309255358716,False,True
+93,238,odd-odd,WS+BSkG3,2+,False,2+,p:5/2+[642] n:1/2+[631],0.29,0.0020644645357306146,True,True
+93,238,odd-odd,HFB-31 table,2+,False,6+,,,,False,
+93,238,odd-odd,BSkG3 table,2+,False,1+,,,,False,
+93,239,odd-A,WS+WS4,5/2+,False,5/2-,p:5/2-[523],0.2184,0.04607815919802727,False,True
+93,239,odd-A,WS+FRDM2012,5/2+,False,5/2+,p:5/2+[642],0.236,0.03518059085618719,True,True
+93,239,odd-A,WS+HFB-31,5/2+,False,5/2+,p:5/2+[642],0.29,0.10967833358321932,True,True
+93,239,odd-A,WS+BSkG3,5/2+,False,5/2+,p:5/2+[642],0.27,0.2582604561240096,True,True
+93,239,odd-A,HFB-31 table,5/2+,False,3/2+,,,,False,
+93,239,odd-A,BSkG3 table,5/2+,False,5/2-,,,,False,
+93,240,odd-odd,WS+WS4,5+,True,0/1-,p:5/2-[523] n:5/2+[622],0.2196,0.04445085622248124,False,True
+93,240,odd-odd,WS+FRDM2012,5+,True,5+,p:5/2+[642] n:5/2+[622],0.237,0.002902589699629088,True,True
+93,240,odd-odd,WS+HFB-31,5+,True,6-,p:5/2+[642] n:7/2-[743],0.29,0.07610348679682921,False,True
+93,240,odd-odd,WS+BSkG3,5+,True,3-,p:5/2+[642] n:1/2-[770],0.27,0.013440458133382793,False,True
+93,240,odd-odd,HFB-31 table,5+,True,4+,,,,False,
+93,240,odd-odd,BSkG3 table,5+,True,5-,,,,False,
+93,241,odd-A,WS+WS4,5/2+,True,5/2-,p:5/2-[523],0.2181,0.04150890618724312,False,True
+93,241,odd-A,WS+FRDM2012,5/2+,True,5/2+,p:5/2+[642],0.237,0.0010796318428574203,True,True
+93,241,odd-A,WS+HFB-31,5/2+,True,5/2+,p:5/2+[642],0.29,0.04404753196557165,True,True
+93,241,odd-A,WS+BSkG3,5/2+,True,5/2+,p:5/2+[642],0.28,0.12734193128985916,True,True
+93,241,odd-A,HFB-31 table,5/2+,True,3/2+,,,,False,
+93,241,odd-A,BSkG3 table,5/2+,True,5/2-,,,,False,
+93,242,odd-odd,WS+WS4,1+,True,6-,p:5/2-[523] n:7/2+[624],0.2171,0.03840996018938492,False,True
+93,242,odd-odd,WS+FRDM2012,1+,True,6-,p:5/2-[523] n:7/2+[624],0.237,0.009764336446638766,False,True
+93,242,odd-odd,WS+HFB-31,1+,True,5+,p:5/2+[642] n:5/2+[622],0.28,0.03832845369860827,False,True
+93,242,odd-odd,WS+BSkG3,1+,True,5+,p:5/2+[642] n:5/2+[622],0.29,0.012634422076244767,False,True
+93,242,odd-odd,HFB-31 table,1+,True,2+,,,,False,
+93,242,odd-odd,BSkG3 table,1+,True,2+,,,,False,
+94,237,odd-A,WS+WS4,7/2-,False,1/2+,n:1/2+[631],0.2105,0.019741603801151086,False,True
+94,237,odd-A,WS+FRDM2012,7/2-,False,1/2+,n:1/2+[631],0.226,0.05185638757989719,False,True
+94,237,odd-A,WS+HFB-31,7/2-,False,1/2+,n:1/2+[631],0.28,0.006361740795567505,False,True
+94,237,odd-A,WS+BSkG3,7/2-,False,1/2-,n:1/2-[761],0.28,0.008213222388206765,False,True
+94,237,odd-A,HFB-31 table,7/2-,False,1/2+,,,,False,
+94,237,odd-A,BSkG3 table,7/2-,False,7/2-,,,,True,
+94,239,odd-A,WS+WS4,1/2+,False,7/2-,n:7/2-[743],0.2187,0.0025531351942482683,False,True
+94,239,odd-A,WS+FRDM2012,1/2+,False,7/2-,n:7/2-[743],0.236,0.026966093788146184,False,True
+94,239,odd-A,WS+HFB-31,1/2+,False,7/2-,n:7/2-[743],0.29,0.008500052838749883,False,True
+94,239,odd-A,WS+BSkG3,1/2+,False,7/2-,n:7/2-[743],0.29,0.008500052838749883,False,True
+94,239,odd-A,HFB-31 table,1/2+,False,7/2-,,,,False,
+94,239,odd-A,BSkG3 table,1/2+,False,7/2-,,,,False,
+94,241,odd-A,WS+WS4,5/2+,False,5/2+,n:5/2+[622],0.2227,0.05346431925825079,True,True
+94,241,odd-A,WS+FRDM2012,5/2+,False,5/2+,n:5/2+[622],0.237,0.11239378933986421,True,True
+94,241,odd-A,WS+HFB-31,5/2+,False,7/2-,n:7/2-[743],0.29,0.09666590384863749,False,True
+94,241,odd-A,WS+BSkG3,5/2+,False,7/2-,n:7/2-[743],0.29,0.06320737277888078,False,True
+94,241,odd-A,HFB-31 table,5/2+,False,5/2+,,,,True,
+94,241,odd-A,BSkG3 table,5/2+,False,5/2+,,,,True,
+94,243,odd-A,WS+WS4,7/2+,False,7/2+,n:7/2+[624],0.2231,0.09791592019395468,True,True
+94,243,odd-A,WS+FRDM2012,7/2+,False,7/2+,n:7/2+[624],0.237,0.0681192652024103,True,True
+94,243,odd-A,WS+HFB-31,7/2+,False,5/2+,n:5/2+[622],0.28,0.09492934664141828,False,True
+94,243,odd-A,WS+BSkG3,7/2+,False,5/2+,n:5/2+[622],0.29,0.1569919709406873,False,True
+94,243,odd-A,HFB-31 table,7/2+,False,7/2+,,,,True,
+94,243,odd-A,BSkG3 table,7/2+,False,7/2+,,,,True,
+94,245,odd-A,WS+WS4,9/2-,True,9/2-,n:9/2-[734],0.221,0.12928182424807344,True,True
+94,245,odd-A,WS+FRDM2012,9/2-,True,9/2-,n:9/2-[734],0.249,0.0751580847654284,True,True
+94,245,odd-A,WS+HFB-31,9/2-,True,5/2+,n:5/2+[622],0.3,0.047686263219263614,False,True
+94,245,odd-A,WS+BSkG3,9/2-,True,7/2+,n:7/2+[624],0.28,0.03533088044878341,False,True
+94,245,odd-A,HFB-31 table,9/2-,True,9/2-,,,,True,
+94,245,odd-A,BSkG3 table,9/2-,True,9/2-,,,,True,
+95,237,odd-A,WS+WS4,5/2-,False,5/2+,p:5/2+[642],0.2087,0.08126476514589698,False,True
+95,237,odd-A,WS+FRDM2012,5/2-,False,5/2-,p:5/2-[523],0.215,0.0328144201439623,True,True
+95,237,odd-A,WS+HFB-31,5/2-,False,1/2+,p:1/2+[651],0.3,0.21120743806382558,False,False
+95,237,odd-A,WS+BSkG3,5/2-,False,1/2+,p:1/2+[651],0.29,0.19665038255415712,False,False
+95,237,odd-A,HFB-31 table,5/2-,False,5/2+,,,,False,
+95,237,odd-A,BSkG3 table,5/2-,False,5/2+,,,,False,
+95,238,odd-odd,WS+WS4,1+,False,2+,p:5/2+[642] n:1/2+[631],0.2123,0.006735516356129345,False,True
+95,238,odd-odd,WS+FRDM2012,1+,False,3-,p:5/2-[523] n:1/2+[631],0.226,0.027781385628715904,False,True
+95,238,odd-odd,WS+HFB-31,1+,False,1+,p:1/2+[651] n:1/2+[631],0.3,0.010171729265710194,True,True
+95,238,odd-odd,WS+BSkG3,1+,False,1+,p:1/2+[651] n:1/2+[631],0.29,0.015204040204704006,True,True
+95,238,odd-odd,HFB-31 table,1+,False,2+,,,,False,
+95,238,odd-odd,BSkG3 table,1+,False,3+,,,,False,
+95,239,odd-A,WS+WS4,5/2-,False,5/2+,p:5/2+[642],0.2164,0.09915123494450573,False,True
+95,239,odd-A,WS+FRDM2012,5/2-,False,5/2-,p:5/2-[523],0.226,0.024964373708573073,True,True
+95,239,odd-A,WS+HFB-31,5/2-,False,1/2+,p:1/2+[651],0.29,0.1925324790684012,False,False
+95,239,odd-A,WS+BSkG3,5/2-,False,1/2+,p:1/2+[651],0.28,0.15867508242761996,False,True
+95,239,odd-A,HFB-31 table,5/2-,False,5/2+,,,,False,
+95,239,odd-A,BSkG3 table,5/2-,False,5/2+,,,,False,
+95,240,odd-odd,WS+WS4,3-,True,6-,p:5/2+[642] n:7/2-[743],0.2197,0.0016272474591974007,False,True
+95,240,odd-odd,WS+FRDM2012,3-,True,1+,p:5/2-[523] n:7/2-[743],0.236,0.02336486113004954,False,True
+95,240,odd-odd,WS+HFB-31,3-,True,3-,p:1/2+[651] n:7/2-[743],0.3,0.008849422968125853,True,True
+95,240,odd-odd,WS+BSkG3,3-,True,3-,p:1/2+[651] n:7/2-[743],0.29,0.008754254330708644,True,True
+95,240,odd-odd,HFB-31 table,3-,True,6-,,,,False,
+95,240,odd-odd,BSkG3 table,3-,True,4+,,,,False,
+95,241,odd-A,WS+WS4,5/2-,False,5/2+,p:5/2+[642],0.2228,0.10231195177170416,False,True
+95,241,odd-A,WS+FRDM2012,5/2-,False,5/2-,p:5/2-[523],0.237,0.00823631316598672,True,True
+95,241,odd-A,WS+HFB-31,5/2-,False,1/2+,p:1/2+[651],0.3,0.2245100469968272,False,True
+95,241,odd-A,WS+BSkG3,5/2-,False,1/2+,p:1/2+[651],0.3,0.2245100469968272,False,True
+95,241,odd-A,HFB-31 table,5/2-,False,5/2+,,,,False,
+95,241,odd-A,BSkG3 table,5/2-,False,5/2+,,,,False,
+95,242,odd-odd,WS+WS4,1-,False,5+,p:5/2+[642] n:5/2+[622],0.2247,0.044382253662549775,False,False
+95,242,odd-odd,WS+FRDM2012,1-,False,0/1-,p:5/2-[523] n:5/2+[622],0.237,0.004242881581426605,True,True
+95,242,odd-odd,WS+HFB-31,1-,False,3-,p:1/2+[651] n:7/2-[743],0.29,0.0894654115727852,False,True
+95,242,odd-odd,WS+BSkG3,1-,False,3-,p:1/2+[651] n:7/2-[743],0.3,0.08352478132496155,False,True
+95,242,odd-odd,HFB-31 table,1-,False,5+,,,,False,
+95,242,odd-odd,BSkG3 table,1-,False,5+,,,,False,
+95,243,odd-A,WS+WS4,5/2-,False,5/2+,p:5/2+[642],0.2249,0.09321920447592824,False,True
+95,243,odd-A,WS+FRDM2012,5/2-,False,5/2+,p:5/2+[642],0.237,0.05648606820731972,False,True
+95,243,odd-A,WS+HFB-31,5/2-,False,5/2-,p:5/2-[523],0.28,0.18051201811258533,True,True
+95,243,odd-A,WS+BSkG3,5/2-,False,1/2+,p:1/2+[651],0.3,0.07406094664217011,False,True
+95,243,odd-A,HFB-31 table,5/2-,False,5/2+,,,,False,
+95,243,odd-A,BSkG3 table,5/2-,False,5/2+,,,,False,
+95,244,odd-odd,WS+WS4,6-,True,1+,p:5/2+[642] n:7/2+[624],0.2257,0.08751474073331023,False,True
+95,244,odd-odd,WS+FRDM2012,6-,True,1+,p:5/2+[642] n:7/2+[624],0.249,0.03407251883444973,False,True
+95,244,odd-odd,WS+HFB-31,6-,True,2+,p:5/2-[523] n:1/2-[770],0.28,0.007341294062420345,False,True
+95,244,odd-odd,WS+BSkG3,6-,True,2+,p:1/2+[651] n:5/2+[622],0.3,0.012839668655335479,False,False
+95,244,odd-odd,HFB-31 table,6-,True,1+,,,,False,
+95,244,odd-odd,BSkG3 table,6-,True,1+,,,,False,
+95,245,odd-A,WS+WS4,5/2+,False,5/2+,p:5/2+[642],0.2233,0.0769289285429896,True,True
+95,245,odd-A,WS+FRDM2012,5/2+,False,5/2+,p:5/2+[642],0.237,0.0624510671450873,True,True
+95,245,odd-A,WS+HFB-31,5/2+,False,5/2-,p:5/2-[523],0.28,0.1484677848951671,False,True
+95,245,odd-A,WS+BSkG3,5/2+,False,5/2-,p:5/2-[523],0.3,0.040122378135092895,False,False
+95,245,odd-A,HFB-31 table,5/2+,False,5/2+,,,,True,
+95,245,odd-A,BSkG3 table,5/2+,False,5/2+,,,,True,
+95,246,odd-odd,WS+WS4,7-,False,7-,p:5/2+[642] n:9/2-[734],0.2238,0.07041040918912156,True,True
+95,246,odd-odd,WS+FRDM2012,7-,False,7-,p:5/2+[642] n:9/2-[734],0.249,0.015553959429192576,True,True
+95,246,odd-odd,WS+HFB-31,7-,False,0/1-,p:5/2-[523] n:5/2+[622],0.29,0.013980793548471593,False,False
+95,246,odd-odd,WS+BSkG3,7-,False,6-,p:5/2-[523] n:7/2+[624],0.29,0.029421124243995123,False,False
+95,246,odd-odd,HFB-31 table,7-,False,2-,,,,False,
+95,246,odd-odd,BSkG3 table,7-,False,7-,,,,True,
+96,241,odd-A,WS+WS4,1/2+,False,1/2+,n:1/2+[631],0.2207,0.00038165653341060146,True,True
+96,241,odd-A,WS+FRDM2012,1/2+,False,7/2-,n:7/2-[743],0.237,0.015338563425022045,False,True
+96,241,odd-A,WS+HFB-31,1/2+,False,7/2-,n:7/2-[743],0.29,0.014369138454534247,False,True
+96,241,odd-A,WS+BSkG3,1/2+,False,7/2-,n:7/2-[743],0.29,0.00888379578860543,False,True
+96,241,odd-A,HFB-31 table,1/2+,False,7/2-,,,,False,
+96,241,odd-A,BSkG3 table,1/2+,False,7/2-,,,,False,
+96,243,odd-A,WS+WS4,5/2+,False,5/2+,n:5/2+[622],0.227,0.03685334150569197,True,True
+96,243,odd-A,WS+FRDM2012,5/2+,False,5/2+,n:5/2+[622],0.248,0.14163256735890584,True,True
+96,243,odd-A,WS+HFB-31,5/2+,False,1/2-,n:1/2-[770],0.28,0.0616714645392723,False,True
+96,243,odd-A,WS+BSkG3,5/2+,False,7/2-,n:7/2-[743],0.3,0.061028938737778704,False,True
+96,243,odd-A,HFB-31 table,5/2+,False,5/2+,,,,True,
+96,243,odd-A,BSkG3 table,5/2+,False,5/2+,,,,True,
+96,245,odd-A,WS+WS4,7/2+,False,7/2+,n:7/2+[624],0.2265,0.07135681591016363,True,True
+96,245,odd-A,WS+FRDM2012,7/2+,False,7/2+,n:7/2+[624],0.249,0.06743630544785373,True,True
+96,245,odd-A,WS+HFB-31,7/2+,False,5/2+,n:5/2+[622],0.29,0.1611738956238028,False,True
+96,245,odd-A,WS+BSkG3,7/2+,False,5/2+,n:5/2+[622],0.3,0.2341356936871869,False,False
+96,245,odd-A,HFB-31 table,7/2+,False,7/2+,,,,True,
+96,245,odd-A,BSkG3 table,7/2+,False,7/2+,,,,True,
+96,247,odd-A,WS+WS4,9/2-,False,9/2-,n:9/2-[734],0.2271,0.14735659598936168,True,True
+96,247,odd-A,WS+FRDM2012,9/2-,False,9/2-,n:9/2-[734],0.25,0.10725964590176451,True,True
+96,247,odd-A,WS+HFB-31,9/2-,False,7/2+,n:7/2+[624],0.29,0.028062817067264878,False,True
+96,247,odd-A,WS+BSkG3,9/2-,False,5/2+,n:5/2+[622],0.3,0.0002957578925844029,False,True
+96,247,odd-A,HFB-31 table,9/2-,False,9/2-,,,,True,
+96,247,odd-A,BSkG3 table,9/2-,False,9/2-,,,,True,
+96,249,odd-A,WS+WS4,1/2+,False,9/2-,n:9/2-[734],0.2259,0.017995845517424724,False,True
+96,249,odd-A,WS+FRDM2012,1/2+,False,9/2-,n:9/2-[734],0.238,0.06120740532415769,False,True
+96,249,odd-A,WS+HFB-31,1/2+,False,9/2-,n:9/2-[734],0.29,0.016308744618719118,False,True
+96,249,odd-A,WS+BSkG3,1/2+,False,9/2-,n:9/2-[734],0.29,0.04401121333745084,False,False
+96,249,odd-A,HFB-31 table,1/2+,False,1/2+,,,,True,
+96,249,odd-A,BSkG3 table,1/2+,False,1/2+,,,,True,
+96,251,odd-A,WS+WS4,3/2+,True,7/2+,n:7/2+[613],0.2239,0.02793712646916402,False,True
+96,251,odd-A,WS+FRDM2012,3/2+,True,1/2+,n:1/2+[620],0.239,0.015150563428915076,False,True
+96,251,odd-A,WS+HFB-31,3/2+,True,1/2-,n:1/2-[770],0.28,0.036592401005113406,False,True
+96,251,odd-A,WS+BSkG3,3/2+,True,9/2-,n:9/2-[734],0.29,0.03178457932810341,False,True
+96,251,odd-A,HFB-31 table,3/2+,True,7/2+,,,,False,
+96,251,odd-A,BSkG3 table,3/2+,True,7/2+,,,,False,
+97,239,odd-A,WS+WS4,7/2+,True,3/2-,p:3/2-[521],0.2115,0.17222539810986104,False,True
+97,239,odd-A,WS+FRDM2012,7/2+,True,3/2-,p:3/2-[521],0.226,0.22948814028039255,False,True
+97,239,odd-A,WS+HFB-31,7/2+,True,5/2-,p:5/2-[523],0.29,0.008192312046613304,False,False
+97,239,odd-A,WS+BSkG3,7/2+,True,5/2-,p:5/2-[523],0.28,0.004651083375164178,False,False
+97,239,odd-A,HFB-31 table,7/2+,True,3/2-,,,,False,
+97,239,odd-A,BSkG3 table,7/2+,True,3/2-,,,,False,
+97,241,odd-A,WS+WS4,7/2+,True,3/2-,p:3/2-[521],0.219,0.18462948083194897,False,True
+97,241,odd-A,WS+FRDM2012,7/2+,True,3/2-,p:3/2-[521],0.237,0.16683748810558185,False,True
+97,241,odd-A,WS+HFB-31,7/2+,True,3/2-,p:3/2-[521],0.3,0.029783358272356786,False,False
+97,241,odd-A,WS+BSkG3,7/2+,True,5/2-,p:5/2-[523],0.29,0.029553538278112246,False,False
+97,241,odd-A,HFB-31 table,7/2+,True,3/2-,,,,False,
+97,241,odd-A,BSkG3 table,7/2+,True,3/2-,,,,False,
+97,243,odd-A,WS+WS4,3/2-,False,3/2-,p:3/2-[521],0.2259,0.1616361805503631,True,True
+97,243,odd-A,WS+FRDM2012,3/2-,False,3/2-,p:3/2-[521],0.237,0.14143379675667722,True,True
+97,243,odd-A,WS+HFB-31,3/2-,False,5/2-,p:5/2-[523],0.28,0.009563170070278515,False,True
+97,243,odd-A,WS+BSkG3,3/2-,False,5/2-,p:5/2-[523],0.3,0.04940313432663823,False,True
+97,243,odd-A,HFB-31 table,3/2-,False,3/2-,,,,True,
+97,243,odd-A,BSkG3 table,3/2-,False,3/2-,,,,True,
+97,244,odd-odd,WS+WS4,4-,False,4-,p:3/2-[521] n:5/2+[622],0.2277,0.029815913801634397,True,True
+97,244,odd-odd,WS+FRDM2012,4-,False,4-,p:3/2-[521] n:5/2+[622],0.237,0.11413564025989742,True,True
+97,244,odd-odd,WS+HFB-31,4-,False,0/1-,p:1/2+[651] n:1/2-[770],0.29,0.035542496916903366,False,True
+97,244,odd-odd,WS+BSkG3,4-,False,1+,p:5/2-[523] n:7/2-[743],0.3,0.049999212989952024,False,False
+97,244,odd-odd,HFB-31 table,4-,False,4-,,,,True,
+97,244,odd-odd,BSkG3 table,4-,False,4+,,,,False,
+97,245,odd-A,WS+WS4,3/2-,False,3/2-,p:3/2-[521],0.2279,0.14303000974075009,True,True
+97,245,odd-A,WS+FRDM2012,3/2-,False,3/2-,p:3/2-[521],0.249,0.10906738814503125,True,True
+97,245,odd-A,WS+HFB-31,3/2-,False,1/2+,p:1/2+[651],0.28,0.00499419202968332,False,True
+97,245,odd-A,WS+BSkG3,3/2-,False,1/2+,p:1/2+[651],0.29,0.03867088912258476,False,True
+97,245,odd-A,HFB-31 table,3/2-,False,3/2-,,,,True,
+97,245,odd-A,BSkG3 table,3/2-,False,3/2-,,,,True,
+97,246,odd-odd,WS+WS4,2-,True,2-,p:3/2-[521] n:7/2+[624],0.2287,0.05700745121177353,True,True
+97,246,odd-odd,WS+FRDM2012,2-,True,2-,p:3/2-[521] n:7/2+[624],0.249,0.05252247051089409,True,True
+97,246,odd-odd,WS+HFB-31,2-,True,2+,p:1/2+[651] n:5/2+[622],0.29,0.04165232424340093,False,False
+97,246,odd-odd,WS+BSkG3,2-,True,2+,p:1/2+[651] n:5/2+[622],0.3,0.03878373533565416,False,False
+97,246,odd-odd,HFB-31 table,2-,True,2-,,,,True,
+97,246,odd-odd,BSkG3 table,2-,True,3+,,,,False,
+97,247,odd-A,WS+WS4,3/2-,False,3/2-,p:3/2-[521],0.2292,0.12216634774332025,True,True
+97,247,odd-A,WS+FRDM2012,3/2-,False,3/2-,p:3/2-[521],0.249,0.08692091239741484,True,True
+97,247,odd-A,WS+HFB-31,3/2-,False,1/2+,p:1/2+[651],0.31,0.004819386642185619,False,True
+97,247,odd-A,WS+BSkG3,3/2-,False,1/2+,p:1/2+[651],0.3,0.04344798459918675,False,True
+97,247,odd-A,HFB-31 table,3/2-,False,3/2-,,,,True,
+97,247,odd-A,BSkG3 table,3/2-,False,3/2-,,,,True,
+97,249,odd-A,WS+WS4,7/2+,False,3/2-,p:3/2-[521],0.23,0.10614022198644124,False,True
+97,249,odd-A,WS+FRDM2012,7/2+,False,3/2-,p:3/2-[521],0.25,0.062169440867752224,False,True
+97,249,odd-A,WS+HFB-31,7/2+,False,3/2-,p:3/2-[521],0.3,0.08185587139496608,False,True
+97,249,odd-A,WS+BSkG3,7/2+,False,1/2+,p:1/2+[651],0.3,0.025129969095004867,False,True
+97,249,odd-A,HFB-31 table,7/2+,False,3/2-,,,,False,
+97,249,odd-A,BSkG3 table,7/2+,False,3/2-,,,,False,
+97,250,odd-odd,WS+WS4,2-,False,6+,p:3/2-[521] n:9/2-[734],0.2279,0.016977684530382398,False,True
+97,250,odd-odd,WS+FRDM2012,2-,False,6+,p:3/2-[521] n:9/2-[734],0.25,0.01304455242119329,False,True
+97,250,odd-odd,WS+HFB-31,2-,False,6+,p:3/2-[521] n:9/2-[734],0.29,0.04637699523583472,False,True
+97,250,odd-odd,WS+BSkG3,2-,False,6+,p:3/2-[521] n:9/2-[734],0.29,0.04637699523583472,False,True
+97,250,odd-odd,HFB-31 table,2-,False,1-,,,,False,
+97,250,odd-odd,BSkG3 table,2-,False,2-,,,,True,
+97,251,odd-A,WS+WS4,3/2-,True,3/2-,p:3/2-[521],0.2254,0.1062411054991661,True,True
+97,251,odd-A,WS+FRDM2012,3/2-,True,3/2-,p:3/2-[521],0.25,0.05917899783286307,True,True
+97,251,odd-A,WS+HFB-31,3/2-,True,3/2-,p:3/2-[521],0.3,0.10775919304138182,True,True
+97,251,odd-A,WS+BSkG3,3/2-,True,3/2-,p:3/2-[521],0.29,0.14823082329568205,True,True
+97,251,odd-A,HFB-31 table,3/2-,True,3/2-,,,,True,
+97,251,odd-A,BSkG3 table,3/2-,True,3/2-,,,,True,
+98,243,odd-A,WS+WS4,1/2+,True,1/2+,n:1/2+[631],0.2259,0.005975317028130367,True,True
+98,243,odd-A,WS+FRDM2012,1/2+,True,7/2-,n:7/2-[743],0.237,0.0015595475245714363,False,True
+98,243,odd-A,WS+HFB-31,1/2+,True,7/2-,n:7/2-[743],0.28,0.005605030516451559,False,True
+98,243,odd-A,WS+BSkG3,1/2+,True,7/2-,n:7/2-[743],0.3,0.014907448477091911,False,True
+98,243,odd-A,HFB-31 table,1/2+,True,7/2-,,,,False,
+98,243,odd-A,BSkG3 table,1/2+,True,7/2-,,,,False,
+98,245,odd-A,WS+WS4,1/2+,False,5/2+,n:5/2+[622],0.231,0.02673515864867948,False,True
+98,245,odd-A,WS+FRDM2012,1/2+,False,5/2+,n:5/2+[622],0.249,0.09830043889184104,False,True
+98,245,odd-A,WS+HFB-31,1/2+,False,1/2-,n:1/2-[770],0.29,0.08988332185382508,False,True
+98,245,odd-A,WS+BSkG3,1/2+,False,7/2-,n:7/2-[743],0.3,0.02150168074988057,False,True
+98,245,odd-A,HFB-31 table,1/2+,False,5/2+,,,,False,
+98,245,odd-A,BSkG3 table,1/2+,False,5/2+,,,,False,
+98,247,odd-A,WS+WS4,7/2+,True,7/2+,n:7/2+[624],0.2314,0.04518368260047312,True,True
+98,247,odd-A,WS+FRDM2012,7/2+,True,7/2+,n:7/2+[624],0.249,0.048765086889505094,True,True
+98,247,odd-A,WS+HFB-31,7/2+,True,5/2+,n:5/2+[622],0.29,0.09778196906156111,False,True
+98,247,odd-A,WS+BSkG3,7/2+,True,5/2+,n:5/2+[622],0.3,0.16309504099287242,False,True
+98,247,odd-A,HFB-31 table,7/2+,True,7/2+,,,,True,
+98,247,odd-A,BSkG3 table,7/2+,True,7/2+,,,,True,
+98,249,odd-A,WS+WS4,9/2-,False,9/2-,n:9/2-[734],0.2326,0.1689771011825788,True,True
+98,249,odd-A,WS+FRDM2012,9/2-,False,9/2-,n:9/2-[734],0.25,0.112668189512662,True,True
+98,249,odd-A,WS+HFB-31,9/2-,False,7/2+,n:7/2+[624],0.3,0.03786086806646327,False,True
+98,249,odd-A,WS+BSkG3,9/2-,False,7/2+,n:7/2+[624],0.3,0.03786086806646327,False,True
+98,249,odd-A,HFB-31 table,9/2-,False,9/2-,,,,True,
+98,249,odd-A,BSkG3 table,9/2-,False,9/2-,,,,True,
+98,251,odd-A,WS+WS4,1/2+,False,9/2-,n:9/2-[734],0.2303,0.014438685784618155,False,True
+98,251,odd-A,WS+FRDM2012,1/2+,False,1/2+,n:1/2+[620],0.25,0.019041640895767875,True,True
+98,251,odd-A,WS+HFB-31,1/2+,False,9/2-,n:9/2-[734],0.29,0.07126810871803024,False,False
+98,251,odd-A,WS+BSkG3,1/2+,False,9/2-,n:9/2-[734],0.29,0.07126810871803024,False,False
+98,251,odd-A,HFB-31 table,1/2+,False,1/2+,,,,True,
+98,251,odd-A,BSkG3 table,1/2+,False,1/2+,,,,True,
+98,253,odd-A,WS+WS4,7/2+,True,7/2+,n:7/2+[613],0.2284,0.021424677140535087,True,True
+98,253,odd-A,WS+FRDM2012,7/2+,True,1/2+,n:1/2+[620],0.24,0.02421825548216716,False,True
+98,253,odd-A,WS+HFB-31,7/2+,True,1/2-,n:1/2-[770],0.27,0.09065462516003919,False,True
+98,253,odd-A,WS+BSkG3,7/2+,True,9/2-,n:9/2-[734],0.29,0.022721962449905653,False,True
+98,253,odd-A,HFB-31 table,7/2+,True,7/2+,,,,True,
+98,253,odd-A,BSkG3 table,7/2+,True,7/2+,,,,True,
+98,255,odd-A,WS+WS4,7/2+,True,1/2+,n:1/2+[620],0.2295,0.0006836625655087802,False,True
+98,255,odd-A,WS+FRDM2012,7/2+,True,3/2+,n:3/2+[622],0.24,0.00304317328813164,False,True
+98,255,odd-A,WS+HFB-31,7/2+,True,1/2+,n:1/2+[620],0.28,0.0161161208302234,False,True
+98,255,odd-A,WS+BSkG3,7/2+,True,1/2+,n:1/2+[620],0.29,0.038928683010209575,False,True
+98,255,odd-A,HFB-31 table,7/2+,True,7/2+,,,,True,
+98,255,odd-A,BSkG3 table,7/2+,True,5/2+,,,,False,
+99,243,odd-A,WS+WS4,7/2+,True,7/2+,p:7/2+[633],0.2232,0.12370921578412053,True,True
+99,243,odd-A,WS+FRDM2012,7/2+,True,7/2+,p:7/2+[633],0.237,0.14085197955634932,True,True
+99,243,odd-A,WS+HFB-31,7/2+,True,3/2-,p:3/2-[521],0.28,0.03504427622762318,False,True
+99,243,odd-A,WS+BSkG3,7/2+,True,3/2-,p:3/2-[521],0.3,0.08170755138080799,False,True
+99,243,odd-A,HFB-31 table,7/2+,True,7/2-,,,,False,
+99,243,odd-A,BSkG3 table,7/2+,True,7/2+,,,,True,
+99,245,odd-A,WS+WS4,3/2-,True,7/2+,p:7/2+[633],0.2321,0.13618377716188013,False,True
+99,245,odd-A,WS+FRDM2012,3/2-,True,7/2+,p:7/2+[633],0.249,0.14313696649879926,False,True
+99,245,odd-A,WS+HFB-31,3/2-,True,3/2-,p:3/2-[521],0.29,0.05072352741806385,True,True
+99,245,odd-A,WS+BSkG3,3/2-,True,3/2-,p:3/2-[521],0.3,0.10680763797286053,True,True
+99,245,odd-A,HFB-31 table,3/2-,True,7/2-,,,,False,
+99,245,odd-A,BSkG3 table,3/2-,True,7/2+,,,,False,
+99,247,odd-A,WS+WS4,7/2+,True,7/2+,p:7/2+[633],0.2334,0.14105570098399922,True,True
+99,247,odd-A,WS+FRDM2012,7/2+,True,7/2+,p:7/2+[633],0.249,0.15241705386699977,True,True
+99,247,odd-A,WS+HFB-31,7/2+,True,1/2+,p:1/2+[651],0.29,0.01878824995114592,False,True
+99,247,odd-A,WS+BSkG3,7/2+,True,3/2-,p:3/2-[521],0.31,0.07824209120435954,False,True
+99,247,odd-A,HFB-31 table,7/2+,True,7/2-,,,,False,
+99,247,odd-A,BSkG3 table,7/2+,True,7/2+,,,,True,
+99,249,odd-A,WS+WS4,7/2+,False,7/2+,p:7/2+[633],0.2336,0.14738135006256436,True,True
+99,249,odd-A,WS+FRDM2012,7/2+,False,7/2+,p:7/2+[633],0.25,0.16318668480403564,True,True
+99,249,odd-A,WS+HFB-31,7/2+,False,7/2+,p:7/2+[633],0.27,0.02876298721910797,True,True
+99,249,odd-A,WS+BSkG3,7/2+,False,3/2-,p:3/2-[521],0.3,0.022847913184650626,False,True
+99,249,odd-A,HFB-31 table,7/2+,False,7/2-,,,,False,
+99,249,odd-A,BSkG3 table,7/2+,False,7/2+,,,,True,
+99,250,odd-odd,WS+WS4,6+,True,8-,p:7/2+[633] n:9/2-[734],0.2349,0.15255434059110073,False,True
+99,250,odd-odd,WS+FRDM2012,6+,True,8-,p:7/2+[633] n:9/2-[734],0.25,0.11520004425349994,False,True
+99,250,odd-odd,WS+HFB-31,6+,True,4+,p:1/2+[651] n:7/2+[624],0.3,0.011019642978037925,False,True
+99,250,odd-odd,WS+BSkG3,6+,True,4+,p:1/2+[651] n:7/2+[624],0.3,0.011019642978037925,False,True
+99,250,odd-odd,HFB-31 table,6+,True,4+,,,,False,
+99,250,odd-odd,BSkG3 table,6+,True,1-,,,,False,
+99,251,odd-A,WS+WS4,3/2-,False,7/2+,p:7/2+[633],0.2348,0.15629354004799767,False,True
+99,251,odd-A,WS+FRDM2012,3/2-,False,7/2+,p:7/2+[633],0.25,0.17557224598950216,False,True
+99,251,odd-A,WS+HFB-31,3/2-,False,1/2+,p:1/2+[651],0.3,0.009239827551998259,False,True
+99,251,odd-A,WS+BSkG3,3/2-,False,1/2+,p:1/2+[651],0.3,0.009239827551998259,False,True
+99,251,odd-A,HFB-31 table,3/2-,False,7/2-,,,,False,
+99,251,odd-A,BSkG3 table,3/2-,False,7/2+,,,,False,
+99,252,odd-odd,WS+WS4,4+,True,8-,p:7/2+[633] n:9/2-[734],0.2332,0.01194625764209456,False,True
+99,252,odd-odd,WS+FRDM2012,4+,True,4+,p:7/2+[633] n:1/2+[620],0.25,0.02088586262239278,True,True
+99,252,odd-odd,WS+HFB-31,4+,True,8-,p:7/2+[633] n:9/2-[734],0.3,0.012089646603207549,False,True
+99,252,odd-odd,WS+BSkG3,4+,True,8-,p:7/2+[633] n:9/2-[734],0.29,0.049030092070622144,False,True
+99,252,odd-odd,HFB-31 table,4+,True,3-,,,,False,
+99,252,odd-odd,BSkG3 table,4+,True,4+,,,,True,
+99,253,odd-A,WS+WS4,7/2+,False,7/2+,p:7/2+[633],0.2305,0.11166397329404731,True,True
+99,253,odd-A,WS+FRDM2012,7/2+,False,7/2+,p:7/2+[633],0.251,0.181156785644774,True,True
+99,253,odd-A,WS+HFB-31,7/2+,False,7/2+,p:7/2+[633],0.28,0.0980354491569686,True,True
+99,253,odd-A,WS+BSkG3,7/2+,False,7/2+,p:7/2+[633],0.29,0.07354259217300763,True,True
+99,253,odd-A,HFB-31 table,7/2+,False,7/2-,,,,False,
+99,253,odd-A,BSkG3 table,7/2+,False,7/2+,,,,True,
+99,254,odd-odd,WS+WS4,7+,False,7+,p:7/2+[633] n:7/2+[613],0.2303,0.016740383268156855,True,True
+99,254,odd-odd,WS+FRDM2012,7+,False,4+,p:7/2+[633] n:1/2+[620],0.24,0.023830594258327453,False,True
+99,254,odd-odd,WS+HFB-31,7+,False,4-,p:7/2+[633] n:1/2-[770],0.27,0.05621955750015262,False,True
+99,254,odd-odd,WS+BSkG3,7+,False,4-,p:7/2+[633] n:1/2-[770],0.28,0.09453835939595057,False,True
+99,254,odd-odd,HFB-31 table,7+,False,1-,,,,False,
+99,254,odd-odd,BSkG3 table,7+,False,6-,,,,False,
+99,255,odd-A,WS+WS4,7/2+,True,7/2+,p:7/2+[633],0.232,0.09200225897587355,True,True
+99,255,odd-A,WS+FRDM2012,7/2+,True,7/2+,p:7/2+[633],0.24,0.17516914595428723,True,True
+99,255,odd-A,WS+HFB-31,7/2+,True,7/2+,p:7/2+[633],0.28,0.12801162185172554,True,True
+99,255,odd-A,WS+BSkG3,7/2+,True,7/2+,p:7/2+[633],0.28,0.0927307389752361,True,True
+99,255,odd-A,HFB-31 table,7/2+,True,7/2-,,,,False,
+99,255,odd-A,BSkG3 table,7/2+,True,7/2-,,,,False,
+100,247,odd-A,WS+WS4,7/2+,True,5/2+,n:5/2+[622],0.2344,0.014865587971101935,False,True
+100,247,odd-A,WS+FRDM2012,7/2+,True,5/2+,n:5/2+[622],0.249,0.062353122348330126,False,True
+100,247,odd-A,WS+HFB-31,7/2+,True,1/2-,n:1/2-[770],0.3,0.08077759641296667,False,False
+100,247,odd-A,WS+BSkG3,7/2+,True,1/2-,n:1/2-[770],0.3,0.06855438446633,False,False
+100,247,odd-A,HFB-31 table,7/2+,True,5/2+,,,,False,
+100,247,odd-A,BSkG3 table,7/2+,True,5/2+,,,,False,
+100,249,odd-A,WS+WS4,7/2+,False,7/2+,n:7/2+[624],0.2368,0.017177947376265434,True,True
+100,249,odd-A,WS+FRDM2012,7/2+,False,7/2+,n:7/2+[624],0.25,0.02448532993335606,True,True
+100,249,odd-A,WS+HFB-31,7/2+,False,5/2+,n:5/2+[622],0.29,0.007855324839536215,False,True
+100,249,odd-A,WS+BSkG3,7/2+,False,5/2+,n:5/2+[622],0.31,0.16574157164680448,False,True
+100,249,odd-A,HFB-31 table,7/2+,False,7/2+,,,,True,
+100,249,odd-A,BSkG3 table,7/2+,False,9/2-,,,,False,
+100,251,odd-A,WS+WS4,9/2-,False,9/2-,n:9/2-[734],0.237,0.19393624060214676,True,True
+100,251,odd-A,WS+FRDM2012,9/2-,False,9/2-,n:9/2-[734],0.25,0.14594470574772422,True,True
+100,251,odd-A,WS+HFB-31,9/2-,False,1/2-,n:1/2-[770],0.29,0.0016983305366550239,False,True
+100,251,odd-A,WS+BSkG3,9/2-,False,7/2+,n:7/2+[624],0.3,0.03690444144329974,False,True
+100,251,odd-A,HFB-31 table,9/2-,False,9/2-,,,,True,
+100,251,odd-A,BSkG3 table,9/2-,False,9/2-,,,,True,
+100,253,odd-A,WS+WS4,1/2+,False,9/2-,n:9/2-[734],0.2345,0.009130858324706947,False,True
+100,253,odd-A,WS+FRDM2012,1/2+,False,1/2+,n:1/2+[620],0.251,0.06698550501505618,True,True
+100,253,odd-A,WS+HFB-31,1/2+,False,9/2-,n:9/2-[734],0.29,0.002915920725080512,False,False
+100,253,odd-A,WS+BSkG3,1/2+,False,9/2-,n:9/2-[734],0.29,0.002915920725080512,False,False
+100,253,odd-A,HFB-31 table,1/2+,False,1/2+,,,,True,
+100,253,odd-A,BSkG3 table,1/2+,False,1/2+,,,,True,
+100,255,odd-A,WS+WS4,7/2+,False,7/2+,n:7/2+[613],0.2316,0.013325215347760988,True,True
+100,255,odd-A,WS+FRDM2012,7/2+,False,1/2+,n:1/2+[620],0.252,0.02773738505979373,False,True
+100,255,odd-A,WS+HFB-31,7/2+,False,1/2-,n:1/2-[770],0.29,0.09096298580585616,False,True
+100,255,odd-A,WS+BSkG3,7/2+,False,1/2-,n:1/2-[770],0.3,0.030544911259378638,False,True
+100,255,odd-A,HFB-31 table,7/2+,False,3/2+,,,,False,
+100,255,odd-A,BSkG3 table,7/2+,False,5/2+,,,,False,
+100,257,odd-A,WS+WS4,9/2+,False,3/2+,n:3/2+[622],0.2316,0.0019227221975770536,False,True
+100,257,odd-A,WS+FRDM2012,9/2+,False,3/2+,n:3/2+[622],0.241,0.00047349837256183136,False,True
+100,257,odd-A,WS+HFB-31,9/2+,False,1/2+,n:1/2+[620],0.28,0.007940737988430424,False,True
+100,257,odd-A,WS+BSkG3,9/2+,False,1/2-,n:1/2-[770],0.28,0.001203615295335858,False,True
+100,257,odd-A,HFB-31 table,9/2+,False,7/2+,,,,False,
+100,257,odd-A,BSkG3 table,9/2+,False,5/2+,,,,False,
+101,245,odd-A,WS+WS4,7/2-,True,7/2-,p:7/2-[514],0.2223,0.0719365815430203,True,True
+101,245,odd-A,WS+FRDM2012,7/2-,True,1/2-,p:1/2-[521],0.237,0.1238904847720751,False,True
+101,245,odd-A,WS+HFB-31,7/2-,True,7/2+,p:7/2+[633],0.29,0.028515974160305158,False,False
+101,245,odd-A,WS+BSkG3,7/2-,True,7/2+,p:7/2+[633],0.3,0.12281386881001011,False,False
+101,245,odd-A,HFB-31 table,7/2-,True,7/2+,,,,False,
+101,245,odd-A,BSkG3 table,7/2-,True,7/2-,,,,True,
+101,249,odd-A,WS+WS4,7/2-,True,7/2-,p:7/2-[514],0.2378,0.020265715117185445,True,True
+101,249,odd-A,WS+FRDM2012,7/2-,True,1/2-,p:1/2-[521],0.25,0.15210902611520416,False,True
+101,249,odd-A,WS+HFB-31,7/2-,True,7/2+,p:7/2+[633],0.29,0.0453596122356279,False,False
+101,249,odd-A,WS+BSkG3,7/2-,True,7/2+,p:7/2+[633],0.3,0.14518630569197544,False,False
+101,249,odd-A,HFB-31 table,7/2-,True,7/2+,,,,False,
+101,249,odd-A,BSkG3 table,7/2-,True,7/2-,,,,True,
+101,251,odd-A,WS+WS4,7/2-,True,7/2-,p:7/2-[514],0.2374,0.039485325265946614,True,True
+101,251,odd-A,WS+FRDM2012,7/2-,True,1/2-,p:1/2-[521],0.25,0.12150320822522431,False,True
+101,251,odd-A,WS+HFB-31,7/2-,True,7/2+,p:7/2+[633],0.3,0.11730732165621294,False,False
+101,251,odd-A,WS+BSkG3,7/2-,True,7/2+,p:7/2+[633],0.3,0.03169067276936621,False,False
+101,251,odd-A,HFB-31 table,7/2-,True,7/2-,,,,True,
+101,251,odd-A,BSkG3 table,7/2-,True,7/2-,,,,True,
+101,253,odd-A,WS+WS4,7/2-,True,7/2-,p:7/2-[514],0.2332,0.07012046880208078,True,True
+101,253,odd-A,WS+FRDM2012,7/2-,True,1/2-,p:1/2-[521],0.251,0.10526668313318033,False,True
+101,253,odd-A,WS+HFB-31,7/2-,True,1/2+,p:1/2+[651],0.29,0.08965335204479385,False,True
+101,253,odd-A,WS+BSkG3,7/2-,True,1/2+,p:1/2+[651],0.3,0.033583995858425864,False,False
+101,253,odd-A,HFB-31 table,7/2-,True,7/2+,,,,False,
+101,253,odd-A,BSkG3 table,7/2-,True,7/2-,,,,True,
+101,255,odd-A,WS+WS4,7/2-,False,7/2-,p:7/2-[514],0.2279,0.0898465260110397,True,True
+101,255,odd-A,WS+FRDM2012,7/2-,False,1/2-,p:1/2-[521],0.252,0.03428038482378282,False,True
+101,255,odd-A,WS+HFB-31,7/2-,False,1/2-,p:1/2-[521],0.29,0.04395861329709494,False,True
+101,255,odd-A,WS+BSkG3,7/2-,False,1/2+,p:1/2+[651],0.3,0.08339798783247332,False,False
+101,255,odd-A,HFB-31 table,7/2-,False,1/2-,,,,False,
+101,255,odd-A,BSkG3 table,7/2-,False,7/2-,,,,True,
+101,256,odd-odd,WS+WS4,1-,True,0/1-,p:7/2-[514] n:7/2+[613],0.2287,0.020833747866875196,True,True
+101,256,odd-odd,WS+FRDM2012,1-,True,3-,p:7/2-[514] n:1/2+[620],0.24,0.010725153836887547,False,False
+101,256,odd-odd,WS+HFB-31,1-,True,3+,p:7/2-[514] n:1/2-[770],0.27,0.03348103957789905,False,False
+101,256,odd-odd,WS+BSkG3,1-,True,0/1-,p:1/2+[651] n:1/2-[770],0.3,0.03549956449302338,True,True
+101,256,odd-odd,HFB-31 table,1-,True,3-,,,,False,
+101,256,odd-odd,BSkG3 table,1-,True,7-,,,,False,
+101,257,odd-A,WS+WS4,7/2-,True,7/2-,p:7/2-[514],0.2289,0.08597357573946796,True,True
+101,257,odd-A,WS+FRDM2012,7/2-,True,7/2-,p:7/2-[514],0.24,0.013413676134190644,True,True
+101,257,odd-A,WS+HFB-31,7/2-,True,1/2+,p:1/2+[651],0.3,0.05753627299914499,False,True
+101,257,odd-A,WS+BSkG3,7/2-,True,1/2+,p:1/2+[651],0.29,0.006744405120219676,False,True
+101,257,odd-A,HFB-31 table,7/2-,True,1/2-,,,,False,
+101,257,odd-A,BSkG3 table,7/2-,True,7/2-,,,,True,
+102,251,odd-A,WS+WS4,7/2+,True,9/2-,n:9/2-[734],0.2287,0.008540213947817121,False,True
+102,251,odd-A,WS+FRDM2012,7/2+,True,9/2-,n:9/2-[734],0.25,0.0016803957506251743,False,True
+102,251,odd-A,WS+HFB-31,7/2+,True,1/2-,n:1/2-[770],0.3,0.006506570269742662,False,True
+102,251,odd-A,WS+BSkG3,7/2+,True,5/2+,n:5/2+[622],0.3,0.04449590937021064,False,True
+102,251,odd-A,HFB-31 table,7/2+,True,7/2+,,,,True,
+102,251,odd-A,BSkG3 table,7/2+,True,9/2-,,,,False,
+102,253,odd-A,WS+WS4,9/2-,False,9/2-,n:9/2-[734],0.2298,0.23274591928532806,True,True
+102,253,odd-A,WS+FRDM2012,9/2-,False,9/2-,n:9/2-[734],0.251,0.17854409340639166,True,True
+102,253,odd-A,WS+HFB-31,9/2-,False,1/2-,n:1/2-[770],0.3,0.003737537429563953,False,True
+102,253,odd-A,WS+BSkG3,9/2-,False,7/2+,n:7/2+[624],0.3,0.014480742628965704,False,True
+102,253,odd-A,HFB-31 table,9/2-,False,9/2-,,,,True,
+102,253,odd-A,BSkG3 table,9/2-,False,9/2-,,,,True,
+102,255,odd-A,WS+WS4,1/2+,True,7/2+,n:7/2+[613],0.2282,0.01877733060324227,False,True
+102,255,odd-A,WS+FRDM2012,1/2+,True,1/2+,n:1/2+[620],0.252,0.06979198207484705,True,True
+102,255,odd-A,WS+HFB-31,1/2+,True,1/2-,n:1/2-[770],0.3,0.06749643533503924,False,False
+102,255,odd-A,WS+BSkG3,1/2+,True,1/2-,n:1/2-[770],0.29,0.04567106756406991,False,False
+102,255,odd-A,HFB-31 table,1/2+,True,1/2+,,,,True,
+102,255,odd-A,BSkG3 table,1/2+,True,1/2+,,,,True,
+102,257,odd-A,WS+WS4,3/2+,True,7/2+,n:7/2+[613],0.2251,0.03148955820560262,False,True
+102,257,odd-A,WS+FRDM2012,3/2+,True,1/2+,n:1/2+[620],0.24,0.030237023621953574,False,True
+102,257,odd-A,WS+HFB-31,3/2+,True,1/2-,n:1/2-[770],0.3,0.08985991346576072,False,True
+102,257,odd-A,WS+BSkG3,3/2+,True,1/2-,n:1/2-[770],0.3,0.08283759823469394,False,True
+102,257,odd-A,HFB-31 table,3/2+,True,3/2+,,,,True,
+102,257,odd-A,BSkG3 table,3/2+,True,5/2+,,,,False,
+102,259,odd-A,WS+WS4,9/2+,False,1/2+,n:1/2+[620],0.2245,0.00297216007001333,False,True
+102,259,odd-A,WS+FRDM2012,9/2+,False,3/2+,n:3/2+[622],0.241,0.0003529317346252503,False,True
+102,259,odd-A,WS+HFB-31,9/2+,False,1/2+,n:1/2+[620],0.28,0.0044378298562819385,False,True
+102,259,odd-A,WS+BSkG3,9/2+,False,1/2+,n:1/2+[620],0.28,0.007701095571528316,False,True
+102,259,odd-A,HFB-31 table,9/2+,False,7/2+,,,,False,
+102,259,odd-A,BSkG3 table,9/2+,False,3/2+,,,,False,
+103,253,odd-A,WS+WS4,7/2-,True,1/2-,p:1/2-[521],0.2317,0.07533395444422653,False,True
+103,253,odd-A,WS+FRDM2012,7/2-,True,7/2-,p:7/2-[514],0.251,0.05280281091575467,True,True
+103,253,odd-A,WS+HFB-31,7/2-,True,1/2+,p:1/2+[651],0.28,0.0011423890179126373,False,True
+103,253,odd-A,WS+BSkG3,7/2-,True,1/2-,p:1/2-[521],0.31,0.2334460039624,False,True
+103,253,odd-A,HFB-31 table,7/2-,True,7/2+,,,,False,
+103,253,odd-A,BSkG3 table,7/2-,True,7/2-,,,,True,
+103,255,odd-A,WS+WS4,1/2-,True,1/2-,p:1/2-[521],0.2313,0.09330786873088115,True,True
+103,255,odd-A,WS+FRDM2012,1/2-,True,7/2-,p:7/2-[514],0.252,0.05977772368765111,False,True
+103,255,odd-A,WS+HFB-31,1/2-,True,1/2+,p:1/2+[651],0.28,0.0017190700302338602,False,True
+103,255,odd-A,WS+BSkG3,1/2-,True,1/2-,p:1/2-[521],0.3,0.11119636031298719,True,True
+103,255,odd-A,HFB-31 table,1/2-,True,7/2+,,,,False,
+103,255,odd-A,BSkG3 table,1/2-,True,5/2-,,,,False,
+104,255,odd-A,WS+WS4,9/2-,True,9/2-,n:9/2-[734],0.2351,0.2530964825328593,True,True
+104,255,odd-A,WS+FRDM2012,9/2-,True,9/2-,n:9/2-[734],0.252,0.22703369156407327,True,True
+104,255,odd-A,WS+HFB-31,9/2-,True,9/2-,n:9/2-[734],0.3,0.00933628979590595,True,True
+104,255,odd-A,WS+BSkG3,9/2-,True,1/2-,n:1/2-[770],0.3,0.0014789984681127244,False,True
+104,255,odd-A,HFB-31 table,9/2-,True,9/2-,,,,True,
+104,255,odd-A,BSkG3 table,9/2-,True,9/2-,,,,True,
+104,257,odd-A,WS+WS4,1/2+,True,7/2+,n:7/2+[613],0.2318,0.028686058428628813,False,True
+104,257,odd-A,WS+FRDM2012,1/2+,True,1/2+,n:1/2+[620],0.252,0.058542130304968354,True,True
+104,257,odd-A,WS+HFB-31,1/2+,True,1/2-,n:1/2-[770],0.29,0.069695883830038,False,False
+104,257,odd-A,WS+BSkG3,1/2+,True,1/2-,n:1/2-[770],0.3,0.07655209355043258,False,False
+104,257,odd-A,HFB-31 table,1/2+,True,1/2+,,,,True,
+104,257,odd-A,BSkG3 table,1/2+,True,3/2-,,,,False,
+106,259,odd-A,WS+WS4,11/2-,True,7/2+,n:7/2+[613],0.2312,0.045268236486527114,False,True
+106,259,odd-A,WS+FRDM2012,11/2-,True,1/2+,n:1/2+[620],0.253,0.047830357097864984,False,True
+106,259,odd-A,WS+HFB-31,11/2-,True,1/2-,n:1/2-[770],0.29,0.0656172039823284,False,False
+106,259,odd-A,WS+BSkG3,11/2-,True,1/2-,n:1/2-[770],0.29,0.0656172039823284,False,False
+106,259,odd-A,HFB-31 table,11/2-,True,1/2+,,,,False,
+106,259,odd-A,BSkG3 table,11/2-,True,1/2+,,,,False,
+106,261,odd-A,WS+WS4,3/2+,True,7/2+,n:7/2+[613],0.228,0.025852246514400323,False,True
+106,261,odd-A,WS+FRDM2012,3/2+,True,1/2+,n:1/2+[620],0.242,0.02065918013472945,False,True
+106,261,odd-A,WS+HFB-31,3/2+,True,1/2+,n:1/2+[620],0.28,0.004935589063520318,False,True
+106,261,odd-A,WS+BSkG3,3/2+,True,1/2-,n:1/2-[770],0.29,0.05513579282151915,False,True
+106,261,odd-A,HFB-31 table,3/2+,True,3/2+,,,,True,
+106,261,odd-A,BSkG3 table,3/2+,True,3/2+,,,,True,
+107,261,odd-A,WS+WS4,5/2-,True,5/2-,p:5/2-[512],0.2274,0.15734345442487063,True,True
+107,261,odd-A,WS+FRDM2012,5/2-,True,5/2-,p:5/2-[512],0.254,0.2728930235829855,True,True
+107,261,odd-A,WS+HFB-31,5/2-,True,1/2+,p:1/2+[651],0.29,0.0003876812363160509,False,True
+107,261,odd-A,WS+BSkG3,5/2-,True,1/2+,p:1/2+[651],0.28,0.02286726738394307,False,True
+107,261,odd-A,HFB-31 table,5/2-,True,5/2-,,,,True,
+107,261,odd-A,BSkG3 table,5/2-,True,5/2-,,,,True,

@@ -1,0 +1,16 @@
+# Conda / mamba environment used for the frozen prediction (versions of the production run).
+#   mamba env create -f environment.yml && mamba activate element119 && pip install -e . --no-deps
+name: element119
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5
+  - scipy=1.18
+  - pandas=3.1
+  - matplotlib=3.10
+  - dynesty=3.2
+  - pytest>=8
+  - pip
+  - pip:
+      - pycatima==1.982

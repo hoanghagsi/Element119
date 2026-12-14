@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.xz   binary
+*.npy  binary
+*.png  binary
+*.pdf  binary
+*.csv  text eol=lf
+*.tex  text eol=lf
+*.tsv  text eol=lf
+# frozen prediction: never normalise (the SHA-256 is part of the pre-registration)
+paper/prereg_50Ti249Bk/prediction_*.csv  -text
+paper/prereg_50Ti249Bk/SHA256SUMS        -text

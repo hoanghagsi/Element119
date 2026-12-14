@@ -1,0 +1,32 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash -el {0}
+    env:
+      MPLBACKEND: Agg
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: environment.yml
+          cache-environment: true
+      - name: Install package
+        run: pip install -e . --no-deps
+      - name: Unpack and check stored results
+        run: python scripts/unpack_results.py
+      - name: Tests (without third-party tables)
+        run: python -m pytest -m "not external"
+      - name: Verify the frozen prediction (Tiers 1 and 2)
+        run: python scripts/verify_prediction.py --full

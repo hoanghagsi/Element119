@@ -1,0 +1,36 @@
+{
+  "title": "Element119: pre-registered prediction of the 50Ti + 249Bk -> element 119 cross sections (code, data, results)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-13",
+  "description": "Code, calibration data, stored posterior samples, tests and the frozen posterior-predictive distribution of the 2n-5n evaporation-residue cross sections of 50Ti + 249Bk -> 299119*. The prediction files are identified by their SHA-256 checksums, which are printed in the accompanying paper.",
+  "creators": [
+    {
+      "name": "Nguyen, Hong-Ha",
+      "affiliation": "GSI Helmholtzzentrum für Schwerionenforschung, Darmstadt, Germany"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "superheavy elements",
+    "element 119",
+    "fusion-evaporation",
+    "Bayesian model averaging",
+    "pre-registration"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25172702",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/hoanghagsi/Element119",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open"
+}

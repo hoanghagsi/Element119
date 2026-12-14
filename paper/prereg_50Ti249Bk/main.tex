@@ -1,0 +1,473 @@
+\documentclass[prc,twocolumn,superscriptaddress,showpacs,amsmath,amssymb]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[utf8]{inputenc}
+\usepackage{hyperref}
+\Urlmuskip=0mu plus 1mu
+\makeatletter\g@addto@macro\UrlBreaks{\do\-}\makeatother
+\input{values}
+
+\begin{document}
+
+\title{Pre-registered prediction of the $^{50}$Ti + $^{249}$Bk excitation function toward element 119}
+
+\author{Hong-Ha Nguyen}
+\affiliation{GSI Helmholtzzentrum f\"ur Schwerionenforschung, Planckstr.~1, 64291 Darmstadt, Germany}
+
+\date{Prediction frozen on \Date}
+
+\begin{abstract}
+We predict the cross sections of the 2n--5n evaporation channels of $^{50}$Ti + $^{249}$Bk $\to$ $^{299}$119$^*$
+before the experiments in progress report their results.
+The cross section is written as $\sigma_\mathrm{ER} = \sigma_\mathrm{cap}\,P_\mathrm{CN}\,W_\mathrm{sur}$, with
+coupled-channels capture, statistical survival probabilities from KEWPIE2 in the Weisskopf--Ewing and the
+Hauser--Feshbach forms, and an effective fusion probability.
+All parts are calibrated together by Bayesian inference on \Ndata\ measured cross sections from \Nrx\ hot-fusion
+reactions and \Nlim\ upper limits, and \Nmodels\ model variants are combined by Bayesian model averaging.
+Leaving out one of the \LOOnrx\ reactions at a time, the measured cross sections are predicted with an rms error of
+\LOOrms\ in $\log_{10}\sigma$ (a factor of \LOOfactor), and \LOOinNinetyFive\,\% of them lie inside the 95\,\%
+predictive interval.
+For a 0.5\,mg/cm$^2$ $^{249}$Bk target we recommend $E^* \approx \EstarFortyOne$\,MeV (\EFortyOneEntry\,MeV at the
+target entrance), inside the range $E^* = \BsideEstarLo$--\BsideEstarHi\,MeV where the systematics of measured barrier
+distributions place the maximum. There the model gives
+$\sigma_{3n} = \SigThreeFortyOne$\,fb (68\,\% interval \SigThreeFortyOneLo--\SigThreeFortyOneHi\,fb) and
+$\sigma_{4n} = \SigFourFortyOne$\,fb (\SigFourFortyOneLo--\SigFourFortyOneHi\,fb); with its sensitivity variants,
+$\sigma_{3n}$ lies between \RobSigFortyOneMin\ and \RobSigFortyOneMax\,fb.
+The model maximum of the 3n channel, $\sigma_{3n} = \SigThree$\,fb (\SigThreeLo--\SigThreeHi\,fb) at
+\EThreeEntry\,MeV ($E^* = \EstarThree$\,MeV), is less reliable: the model does not reproduce the fall of the
+$^{50}$Ti + $^{242}$Pu cross section when $E^*$ is lowered by 5\,MeV. The prediction at the recommended energy does
+not change when the calibration data are placed with the mass table of their authors or when the random effects are
+pooled by beam.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+The heaviest element made so far, oganesson ($Z=118$), was produced with $^{48}$Ca beams on the heaviest available
+targets. Elements 119 and 120 need heavier beams. The lightest beam that reaches $Z=119$ on an available
+target is $^{50}$Ti on $^{249}$Bk.
+TASCA searched for this reaction and set a limit of 65\,fb for the sum of the evaporation channels at a mid-target
+energy of 281.5\,MeV~\cite{Khuyagbaatar2020}.
+The reaction $^{50}$Ti + $^{244}$Pu $\to$ Lv was measured with 0.44\,pb~\cite{Gates2024}, and the
+$^{50}$Ti + $^{242}$Pu and $^{54}$Cr + $^{238}$U reactions at the SHE Factory~\cite{Oganessian2025}.
+The $^{50}$Ti + $^{249}$Bk experiment started on 1 June 2026 at the DC-280 cyclotron and the DGFRS-2 separator of the
+JINR SHE Factory, with about 20\,mg of $^{249}$Bk and a beam energy corresponding to $E^* \approx 40$\,MeV~\cite{JINR2026a,JINR2026b}.
+By June 2026 it had reached a one-event sensitivity of 480\,fb; a sensitivity of 180--200\,fb, for a dose of about
+$10^{19}$ ions, was quoted as needed to observe one event~\cite{JINR2026a}.
+No result of this experiment had been published when the prediction was frozen, and the calibration uses only
+published data.
+
+Model predictions of such cross sections differ by orders of magnitude, mainly because the fission barriers of the
+compound nuclei and the fusion probability are not known well enough.
+A prediction that is published before the measurement is a test of the models that a fit to the data cannot
+provide. This paper freezes such a prediction, with its uncertainty, for the whole excitation function.
+
+\section{Model}
+For a channel with $x$ evaporated neutrons,
+\begin{multline}
+\log_{10}\sigma_{xn} = \log_{10}\sigma_\mathrm{cap}(E_\mathrm{cm}) + \log_{10}W_{xn}(E^*;\theta) \\
+ + \log_{10} f(E^*) + \log_{10}P^0_r ,
+\end{multline}
+with $E^* = E_\mathrm{cm} + Q$.
+\begin{itemize}
+\item $\sigma_\mathrm{cap}$ is computed with CCFULL~\cite{CCFULL}, including the static deformation of the target
+(rotational band up to $6^+$) and one quadrupole phonon of the projectile. Two nuclear potentials are used:
+Aky\"uz--Winther~\cite{AkyuzWinther}, and the same potential shifted to the empirical barrier $B_0$ of Ref.~\cite{Swiatecki2005}.
+\item $W_{xn}$ is the survival probability from KEWPIE2~\cite{KEWPIE2} for four sets of masses and fission
+barriers: FRDM1995~\cite{FRDM1995} with the M\"oller barrier table distributed with KEWPIE2 and with the
+Thomas--Fermi barriers of Ref.~\cite{Myers1999}, KTUY05~\cite{KTUY} with the KTUY barrier table distributed with
+KEWPIE2, and WS4~\cite{WS4} with BFWS4~\cite{BFWS4}. The parameters $\theta$ are a global shift $\Delta B_f$ of the barrier table,
+the shell-damping energy $E_d$ and the level-density ratio $a_f/a_n$.
+Two forms of the decay are used. The Weisskopf--Ewing (WE) form~\cite{WE} ignores angular momentum. The
+Hauser--Feshbach (HF) form~\cite{HF} follows the spin distribution and takes the moment-of-inertia factor $I$ of
+KEWPIE2 as a fourth parameter ($I = 0.4$ is the program default, $I = 1$ the rigid sphere).
+$Q$ is the value used by KEWPIE2 for that mass table.
+\item $f(E^*) = 1/\{1 + \exp[(E^*_B - E^*)/\Delta]\}$ is the energy dependence of the fusion probability of
+Ref.~\cite{Zagrebaev2008}, with $E^*_B$ at the Bass barrier~\cite{Bass1980} and $\Delta$ free.
+\item $\log_{10}P^0_r = \alpha + \beta(x_m - 0.80) + \eta(E^* - E^*_B - 5\,\mathrm{MeV}) + \delta_r$ is an effective
+normalisation with the mean fissility $x_m$ and a random effect $\delta_r \sim N(0,\tau^2)$ for each reaction.
+It also absorbs the errors of $\sigma_\mathrm{cap}$ and $W_{xn}$, and is therefore not capped at 1.
+A prior $\log_{10}P^0(x_m = 0.78) \sim N(-1.0, 0.6^2)$ represents the measured fusion probabilities of
+$^{48}$Ca + actinide reactions compiled in Ref.~\cite{Yanez2013}.
+\item The data require a trend with the charge of the compound nucleus. Three forms are compared: a trend of
+$\log_{10}P^0$ with $Z_\mathrm{CN}$, a barrier shift $\Delta B_f + g(Z_\mathrm{CN}-115)$, and the same with an additional
+term $h(N_\mathrm{CN}-177)$.
+\end{itemize}
+\paragraph*{Alternative form of the fusion step.}
+To test the form of $P^0$, the calibration was repeated with the fusion probability of the fusion-by-diffusion (FBD)
+model~\cite{Swiatecki2005,Cap2022} in place of $\alpha$, $\beta$ and $\eta$:
+$P_\mathrm{CN} = \tfrac12\,\mathrm{erfc}\sqrt{H/T}$, averaged over the partial waves up to the capture limit, with
+the saddle-to-injection barrier $H$ from the liquid-drop fission valley of Ref.~\cite{Hagino2018} and the injection
+point $s_\mathrm{inj} = s_0 - k(E_\mathrm{cm} - B_0)$, where $s_0$ and $k$ are fitted.
+In a leave-one-reaction-out test (bfZN trend, WE decay), the FBD variants have \LooFbdWeight\ of the evidence. They
+predict the left-out reactions with heavier beams worse. The geometric-mean ratio of measured to predicted cross
+section is \LooFbdTi\ for $^{50}$Ti (\LooTiN\ points) and \LooFbdCr\ for $^{54}$Cr + $^{238}$U with FBD, against
+\LooAbTi\ and \LooAbCr\ with the form above. The FBD variants are therefore not part of the model average; their
+prediction is quoted in Sec.~\ref{sec:pred} as a measure of the structural uncertainty.
+
+KEWPIE2 takes about 1\,min per run in the WE form and 1.5--20\,min per excitation energy in the HF form, too long
+for sampling. $W_{xn}$ is therefore replaced by emulators trained on Latin-hypercube designs of KEWPIE2 runs: a
+polynomial for WE and, for HF, a Gaussian process for the difference $\log_{10}W^\mathrm{HF} -
+\log_{10}W^\mathrm{WE}$ at the same $\theta$.
+The leave-one-out error of the emulators is added to the likelihood.
+
+\section{Data and inference}
+\label{sec:data}
+The calibration uses \Ndata\ measured cross sections of \Nrx\ reactions ($Z_\mathrm{CN} = 112$--118) and \Nlim\ upper
+limits, with references for every entry in the data file deposited with this paper (\texttt{she\_xs.csv}).
+Measured points have a
+log-normal likelihood with the published asymmetric errors (for the single-event point of
+Ref.~\cite{Oganessian2026}, the 68\,\% Poisson interval of one event); upper limits enter as the Poisson probability of
+observing no event. The random effects are integrated out analytically or by Gauss--Hermite quadrature.
+Each point is placed at the c.m.\ energy in the middle of the target, $E_\mathrm{lab}A_t/(A_t+A_p)$, if the
+mid-target beam energy is published and agrees with the authors' $E^*$ within 3\,MeV, and otherwise at
+$E^*_\mathrm{paper} - Q_\mathrm{med}$. The second rule ignores the mass table of the authors (that of
+Ref.~\cite{MS96} for DGFRS), whose $Q$ values for these compound nuclei lie \EplDqMin--\EplDqMax\,MeV above
+$Q_\mathrm{med}$. It places \EplN\ of the \EplNtot\ points \EplShiftMin--\EplShiftMax\,MeV too high in $E_\mathrm{cm}$,
+the three $^{50}$Ti + $^{242}$Pu points by \EplShiftTi\,MeV. A sensitivity variant (WE) moves these points by
+$Q_\mathrm{auth} - Q_\mathrm{med}$ of their compound nucleus, taken from the data of the same compound nucleus that
+quote both energies. It gives $\sigma_{3n} = \EplSigFortyOne$\,fb (68\,\%: \EplSigFortyOneLo--\EplSigFortyOneHi\,fb) at
+$E^*\approx41$\,MeV (Table~\ref{tab:robust}) and leaves the test of Sec.~\ref{sec:test} unchanged: the prediction fails
+at \EplNhi\ or more events in 100 beam-days, and $P(N\ge1) = \EplPone$.
+Each of the \Nmodels\ model variants (trend form $\times$ capture potential $\times$ mass/barrier set $\times$
+evaporation form) is sampled by nested sampling~\cite{Skilling2006} with dynesty~\cite{Speagle2020}, and the
+variants are averaged with their Bayesian evidences~\cite{Hoeting1999}.
+The posterior weights are \WeightWE\ for the WE variants and \WeightHF\ for the HF variants; the largest single
+weight belongs to (\BestModel).
+
+\section{Validation}
+\label{sec:valid}
+Every reaction with measured cross sections was left out in turn, the calibration repeated, and its points predicted.
+Over the \LOOn\ points of \LOOnrx\ reactions, the model average predicts $\log_{10}\sigma$ with an rms error of
+\LOOrms\ (a factor of \LOOfactor); \LOOxThree\,\% of the points lie within a factor of 3, and \LOOinNinetyFive\,\%
+inside the 95\,\% predictive interval. The points of one reaction are left out together and share its
+normalization, so these fractions rest on \LOOnrx\ independent tests. Tested jointly per reaction, the left-out
+data agree with their predictive distributions ($\sum z_R^2 = \TauChi$ for \TauRxN\ reactions, $p = \TauP$), and a
+scale factor on $\tau$ above \TauKnine\ is excluded at 95\,\%. With $\tau$ scaled by this factor, the 3n maximum of
+Table~\ref{tab:opt} would be \TauSensSig\,fb (68\,\%: \TauSensLo--\TauSensHi\,fb), and the DGFRS-2 probability of at
+least one event in 100 beam-days (Sec.~\ref{sec:pred}) \TauSensPone\ instead of \PoneOpt. The prediction below is an extrapolation by one unit in $Z_\mathrm{CN}$
+beyond the heaviest calibration data; the corresponding test from $Z_\mathrm{CN} \le 117$ to Og, a single
+reaction, passed, while the extrapolation from $Z_\mathrm{CN} \ge 113$ down to Cn failed by a factor of about 30.
+
+\section{Prediction}
+\label{sec:pred}
+Table~\ref{tab:opt} gives the optimum of each channel for a target of \TargetMg\,mg/cm$^2$ $^{249}$Bk (as BkO$_2$) on a
+0.68\,mg/cm$^2$ Ti backing, with the beam energy before the backing; Fig.~\ref{fig:pred}(a) shows the excitation
+functions. Energy losses in the backing and in the target layer are computed with CATIMA~\cite{CATIMA}. Since experiments use different targets, Table~\ref{tab:thin} and Fig.~\ref{fig:pred}(b) give the
+thin-target excitation function, i.e. $\sigma$ at a single beam energy, against the mean beam energy in the target.
+The predicted sum of all channels at the TASCA energy is \TascaSum\,fb (97.5\,\% quantile \TascaSumHi\,fb), compatible
+with the 65\,fb limit, which was also part of the calibration data.
+A preliminary limit of 4.85\,fb for $^{51}$V + $^{248}$Cm $\to$ $^{299}$119$^*$ from RIKEN~\cite{Cap2026} is not part of the
+calibration; for that reaction the model gives a summed cross section of \VCmMed\,fb at its maximum
+($E^*=\VCmEstar$\,MeV; 97.5\,\% quantile \VCmHi\,fb) and a probability of \RikenP\ for a value above the limit.
+Because $^{51}$V + $^{248}$Cm forms the same compound nucleus, the limit is informative: added as a zero-event
+observation at its 90\,\% confidence level at the model maximum, it would lower $\sigma_{3n}$ of
+$^{50}$Ti + $^{249}$Bk at $E^*\approx41$\,MeV (thin target) from \RikenSigBefore\ to \RikenSigAfter\,fb and the DGFRS-2
+probability of at least one event in 100 beam-days from \RikenPoneBefore\ to \RikenPoneAfter. The pre-registered
+prediction does not include it. The energy dependence of $^{51}$V + $^{248}$Cm is also less certain than that of the
+$^{50}$Ti reactions: its measured average barrier lies \BassBzeroV\,MeV below the Bass barrier~\cite{Tanaka2022},
+against \BassBzeroCa\ and \BassBzeroTi\,MeV for $^{48}$Ca and $^{50}$Ti + $^{248}$Cm (limitation~(v)).
+With the FBD form of the fusion step, which is not in the average, the 3n cross section at the energy of the 3n
+maximum of Table~\ref{tab:opt} is \SigThreeAlt\,fb (68\,\%: \SigThreeAltLo--\SigThreeAltHi\,fb), a factor of
+\AltRatioThree\ below the model average; at $E^*\approx41$\,MeV it is \SigThreeAltFortyOne\,fb, a factor of
+\AltRatioThreeFortyOne\ below.
+Its maximum, \SigThreeAltOpt\,fb, lies at $E^* = \EstarThreeAltOpt$\,MeV. For the 4n channel, the values are
+\SigFourAlt\,fb and a factor of \AltRatioFour\ at the 4n maximum, and a factor of \AltRatioFourFortyOne\ at
+$E^*\approx41$\,MeV.
+Two predictions published in 2026 can be compared at the same beam energy. ECC3~\cite{Wang2026} gives a 4n maximum
+of \EccSig\,fb at $E_\mathrm{cm} = \EccEcm$\,MeV ($E_\mathrm{lab} = \EccElab$\,MeV). There the thin-target model
+average is $\sigma_{4n} = \Ecc$\,fb (68\,\%: \EccLo--\EccHi\,fb; 97.5\,\% quantile \EccTop\,fb) and the sum of the
+channels \EccSum\,fb (\EccSumLo--\EccSumHi\,fb): the summed cross sections agree, the dominant channel does not. The
+dinuclear-system calculation of Ref.~\cite{Kayumov2026} gives $\sigma_{3n} = \DnsSig$\,fb at
+$E_\mathrm{lab} = \DnsElab$\,MeV, against \Dns\,fb (68\,\%: \DnsLo--\DnsHi\,fb) here.
+
+The 3n maximum of Table~\ref{tab:opt} lies at $E^* = \EstarThree$\,MeV. At the recommended energy,
+$E^* \approx \EstarFortyOne$\,MeV (entrance energy \EFortyOneEntry\,MeV), the model average gives $\sigma_{3n} = \SigThreeFortyOne$\,fb
+(68\,\%: \SigThreeFortyOneLo--\SigThreeFortyOneHi\,fb) and $\sigma_{4n} = \SigFourFortyOne$\,fb
+(\SigFourFortyOneLo--\SigFourFortyOneHi\,fb). For DGFRS-2 we assume a \DesignLayer\,mg/cm$^2$ layer, a \BeamPmua\,p$\mu$A $^{50}$Ti beam and an efficiency
+drawn uniformly from 0.30--0.40, the range back-calculated from the $^{50}$Ti + $^{242}$Pu
+experiment~\cite{Oganessian2025}. The probability of at least one event in 100 beam-days is then
+\PoneOpt\ at $E^* = \EstarOptDesign$\,MeV and \PoneFortyOne\ at $E^* = \EstarRefDesign$\,MeV; a probability of 0.5
+needs \DaysHalfOpt\ and \DaysHalfFortyOne\ beam-days, i.e. a dose of $\DoseHalfFortyOne$ ions at
+$E^*\approx41$\,MeV. At the dose of $10^{19}$ ions quoted for a one-event sensitivity of 180--200\,fb~\cite{JINR2026a},
+the model average expects \MuDoseJinr\ events at $E^*\approx41$\,MeV, where the posterior mean of the target-averaged
+sum of the channels is \SigMeanFortyOne\,fb. These numbers neglect the decay of $^{249}$Bk
+($T_{1/2} = \BkHalfLife$\,d~\cite{NUBASE2020}), which lowers the mean number of target atoms over 100 days of
+continuous irradiation of a fresh target by \BkDecayLoss\,\% and the probability of at least one event at
+$E^*\approx41$\,MeV from \TestPone\ to \TestPoneDecay.
+Table~\ref{tab:robust} repeats these numbers for the sensitivity variants of Secs.~\ref{sec:valid}
+and~\ref{sec:limits}. At $E^*\approx41$\,MeV, $\sigma_{3n}$ stays between \RobSigFortyOneMin\ and
+\RobSigFortyOneMax\,fb and the probability of at least one event between \RobPoneFortyOneMin\ and
+\RobPoneFortyOneMax. At the optimum, which lies between $E^*=\RobEmaxMin$ and \RobEmaxMax\,MeV, the values range from
+\RobSigMaxMin\ to \RobSigMaxMax\,fb and from \RobPoneMin\ to \RobPoneMax.
+
+\paragraph*{Recommended beam energy.}
+We recommend $E^* \approx \EstarFortyOne$\,MeV, i.e. \EFortyOneEntry\,MeV at the entrance of the target of
+Table~\ref{tab:opt}, rather than the 3n maximum; this is close to the $E^*\approx40$\,MeV chosen for the JINR
+experiment~\cite{JINR2026a}. Three results support this choice.
+First, it lies where the data closest to $^{299}$119 constrain the model. $^{50}$Ti + $^{244}$Pu~\cite{Gates2024}
+and the highest cross section of $^{50}$Ti + $^{242}$Pu~\cite{Oganessian2025} were measured at a quoted
+$E^* = 41$\,MeV ($E^* = \EstarTiPuFour$ and \EstarTiPuTwo\,MeV with $Q_\mathrm{med}$), and measured barrier
+distributions place the maximum of hot-fusion cross sections at $E^* = \BsideEstarLo$--\BsideEstarHi\,MeV for
+$^{50}$Ti + $^{249}$Bk (limitation~(v)).
+Second, the model does not reproduce the energy dependence of $^{50}$Ti + $^{242}$Pu (limitation~(v)): it gives
+$\sigma(36)/\sigma(41) = \PuRatio$, while \TiShapeRobs\ was measured. If the $^{50}$Ti + $^{249}$Bk cross section falls
+below 41\,MeV in the same way, it is lower near the predicted maximum than at 41\,MeV, not a factor of
+\RatioThreeFortyOne\ higher.
+Third, the sensitivity variants agree better at 41\,MeV (\RobSigFortyOneMin--\RobSigFortyOneMax\,fb) than at the
+maximum (\RobSigMaxMin--\RobSigMaxMax\,fb).
+At 41\,MeV the 4n channel is within a factor of \RatioFourFortyOne\ of its own maximum, and both the 3n and the 4n
+products decay into known daughters (Table~\ref{tab:chain}).
+Within the model average the choice has a cost: the probability of at least one event in 100 beam-days is
+\PoneFortyOne\ instead of \PoneOpt, and a probability of 0.5 needs \DaysHalfFortyOne\ instead of \DaysHalfOpt\
+beam-days.
+The recommendation does not change the prediction: the pre-registered predictive distributions cover all energies
+(Table~\ref{tab:thin}), and the test of Sec.~\ref{sec:test} applies at any energy.
+
+
+\begin{table}[t]
+\caption{\label{tab:opt}Maximum of each channel for \TargetMg\,mg/cm$^2$ $^{249}$Bk on 0.68\,mg/cm$^2$ Ti.
+$E_\mathrm{entry}$: beam energy before the backing; $E_\mathrm{lab}^\mathrm{mid}$: mean beam energy in the Bk layer;
+$E^* = E_\mathrm{cm} + Q_\mathrm{med}$ with $Q_\mathrm{med}$ the median over mass tables. Days per event at the median
+$\sigma$ for a 1\,p$\mu$A beam and an efficiency of \EffTab, the middle of the DGFRS-2 range for $^{50}$Ti
+(Sec.~\ref{sec:pred}).}
+\resizebox{\columnwidth}{!}{\input{tab_optimum}}
+\end{table}
+
+\begin{table}[t]
+\caption{\label{tab:robust}The $^{50}$Ti + $^{249}$Bk 3n prediction in the sensitivity variants. Production: the model
+average of Table~\ref{tab:opt}. $\tau\times k$: scatter of the random effect of a new reaction scaled by $k$
+(Sec.~\ref{sec:valid}). Barrier $x_b$: fusion barrier of $f(E^*)$ rising with the mean fissility (WE variants,
+limitation~(v)). Poisson: points with at most three events enter with a Poisson likelihood of the event number
+instead of a log-normal one (WE variants). Authors' $Q$: data placed with the mass table of their authors
+(Sec.~\ref{sec:data}), alone and with $x_b$ (WE variants). FBD: fusion-by-diffusion form of $P_\mathrm{CN}$, not part of the average
+(limitation~(ii)).
+$\sigma$ for \TargetMg\,mg/cm$^2$ $^{249}$Bk; $P(N\geq1)$ for 100 beam-days at DGFRS-2 with the
+\DesignLayer\,mg/cm$^2$ design layer, at the design optimum and at $E^*\approx41$\,MeV.}
+\resizebox{\columnwidth}{!}{\input{tab_robust}}
+\end{table}
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{fig_prediction}
+\caption{\label{fig:pred}Predicted excitation functions of $^{50}$Ti + $^{249}$Bk (model average).
+(a) Averaged over the target of Table~\ref{tab:opt}, against the beam energy at the target entrance.
+(b) Thin target, against the beam energy; thin lines: medians of the WE and HF variants alone; dash-dotted: median
+with the FBD form of the fusion step (not in the average); triangle: TASCA
+limit for the sum of the channels~\cite{Khuyagbaatar2020}.}
+\end{figure*}
+
+\begin{table*}[t]
+\caption{\label{tab:thin}Thin-target prediction: median [68\,\% interval] (95\,\% interval) of $\sigma$ in fb.}
+\input{tab_thin}
+\end{table*}
+
+The 3n and 4n products decay by $\alpha$ emission into $^{292,291}$Ts and then into the known
+$^{288,287}$Mc~\cite{Oganessian2022}, so that a new element would be identified through known daughters
+(Table~\ref{tab:chain}). Half-lives of unknown nuclei are the median and 68\,\% range of an ensemble of seven mass
+models (WS4 and WS4+RBF~\cite{WS4}, FRDM2012~\cite{FRDM2012}, FRDM1995~\cite{FRDM1995}, KTUY05~\cite{KTUY},
+HFB-31~\cite{HFB31} and BSkG3~\cite{BSkG3}), with $\alpha$ half-lives from the universal decay law~\cite{UDL} and a
+Gamow-like model~\cite{Zdeb2013}, and with spontaneous-fission and $\beta$ systematics fitted to measured half-lives;
+measured values are from NUBASE2020~\cite{NUBASE2020}.
+
+Ground-state spins and parities are less certain than the decay properties. We compute them in a deformed
+Woods--Saxon potential~\cite{Cwiok1987} with BCS pairing and the WS4 and FRDM2012 shapes, with the
+Gallagher--Moszkowski rule~\cite{GM1958} for odd-odd nuclei. Each $J^\pi$ receives the Boltzmann probability
+$\propto \sum_k e^{-E_k/T}$ over its one-quasiparticle states $k$, and the probabilities of the two shape sets are
+averaged. With the universal parameters~\cite{Cwiok1987}, the most probable $J^\pi$ is the measured one for
+\SpinUnivCv\,\% of the \SpinN\ odd-$A$ nuclei with $Z = 92$--110 (BSkG3 table: \SpinBskg\,\%; HFB-31 table:
+\SpinHfb\,\%). The misses recur for the same pairs of orbitals in neighboring nuclei, e.g.\ $\pi 7/2^-[514]$ and
+$\pi 1/2^-[521]$ in Md. Following Ref.~\cite{Chasman1997}, we therefore refit the proton spin--orbit strength, radius
+and diffuseness to the odd-$Z$ nuclei, with a Gaussian prior around the universal values; $T$ is set by
+cross-validation. The fit raises the spin--orbit strength by \SpinSoFrdm\,\% (FRDM2012 shapes) and \SpinSoWsFour\,\%
+(WS4 shapes), lowers the diffuseness from \SpinAUniv\ to \SpinAFrdm\ and \SpinAWsFour\,fm and leaves the radius
+unchanged. Out of sample, the accuracy for the \SpinNp\ odd-$Z$ nuclei rises from \SpinUnivCvP\,\% to
+\SpinFitCvP\,\% in five-fold cross-validation, and from \SpinUnivExP\,\% to \SpinFitExP\,\% for the \SpinNexP\ odd-$Z$
+nuclei with $Z \ge 99$ when only $Z \le 98$ is fitted. For the \SpinOON\ odd-odd nuclei, which are not fitted, it
+rises from \SpinOOUniv\,\% to \SpinOOFit\,\%, and the measured $J^\pi$ is among the two most probable for
+\SpinOOFitTwo\,\%. The same refit of the neutron parameters does not improve the odd-$N$ nuclei, so neutrons keep the
+universal values (\SpinUnivCvN\,\%). Part of the remaining error lies beyond a mean-field model: in \SpinNdeg\ odd-$A$
+nuclei a state of another $J^\pi$ lies within \SpinDegCut\,keV of the ground state, and the calculation reproduces
+\SpinDegHit\,\% of them, against \SpinDegRest\,\% of the others. The probabilities are calibrated: \SpinSureCvHit\ of
+the \SpinSureCv\ cross-validated predictions with probability above \SpinSure\ are right, and \SpinSureExHit\ of the
+\SpinSureEx\ in the extrapolation to $Z \ge 99$.
+
+The heads of the chains are nearly spherical in both shape tables ($|\beta_2| \le \SpinUueBBtwo$). For $^{295}$119
+the calculation gives $J^\pi = \SpinUueAfit$ with probability \SpinUueAfitp; however, $Z = 119$ lies \SpinDZ\ units
+above the heaviest fitted nucleus ($Z = \SpinZfit$), and a spherical shape gives $\SpinUueAsph$. For $^{296}$119 it
+gives $\SpinUueBfitA$ (probability \SpinUueBfitAp), $\SpinUueBfitB$ (\SpinUueBfitBp) or $\SpinUueBfitC$
+(\SpinUueBfitCp). The two shape sets differ in the odd neutron ($N = 177$): $\SpinUueBnuWsFour$ with the WS4 shapes
+($J^\pi = \SpinUueBtopWsFour$) and $\SpinUueBnuFrdm$ with the FRDM2012 shapes ($\SpinUueBtopFrdm$). A spherical shape
+with the Nordheim rules~\cite{Nordheim1950} gives $\SpinUueBsph$. Only the negative parity is common to all variants,
+so the identification rests on the known daughters and not on spins.
+
+\begin{table}[t]
+\caption{\label{tab:chain}Expected decay chains of the 3n and 4n products.}
+\resizebox{\columnwidth}{!}{\input{tab_chain}}
+\end{table}
+
+\section{How to test the prediction}
+\label{sec:test}
+The prediction is the posterior predictive distribution in the files deposited with this paper,
+\texttt{prediction\_50Ti249Bk\_thin.csv} (SHA-256 \texttt{\ShaThin}) and \texttt{prediction\_50Ti249Bk\_target.csv}
+(SHA-256 \texttt{\ShaTarget}).
+These files give quantiles of $\sigma$. The test uses the number of observed events instead, because one to a few
+events determine a cross section only to within a factor of several.
+For a reported experiment, the predictive distribution of the number of events $N$ is the Poisson distribution
+averaged over the posterior draws of the target-averaged $\sigma$. It follows from the beam energy before the
+target, the dose, the target thickness, the decay of $^{249}$Bk since its separation, and the reported efficiency
+(uniform in 0.30--0.40 if none is reported), and is computed from the stored posterior samples with the script
+\texttt{prereg\_checks} of the repository Element119 (16\,000 posterior draws with fixed random seeds). The
+prediction fails if the observed number $n$ has $P(N \ge n) < 0.025$ or $P(N \le n) < 0.025$.
+In the DGFRS-2 setting of Sec.~\ref{sec:pred} at $E^*\approx41$\,MeV, one event corresponds to \TestFbPerEvent\,fb
+after 100 beam-days, and the prediction fails if \TestNhi\ or more events are observed in that time
+($\sigma \gtrsim \TestSigHi$\,fb; $P(N \ge \TestNhi) = \TestPgeNhi$, $P(N \ge \TestNhiM) = \TestPgeNhiM$). A null result cannot reject it in practice: with a constant amount of $^{249}$Bk,
+$P(N = 0)$ falls below 0.025 only after \TestDaysNull\ beam-days (\TestYearsNull\ years), and with a single target,
+whose $^{249}$Bk decays, it never falls below \TestPzeroDecay. A null result therefore constrains only the upper tail.
+
+The beam energy enters through $E^*$. The WS4 mass/barrier set carries a posterior weight of \WsFourWeight, so the
+prediction uses the WS4 value of $Q$; the calibration reactions use the same table, so a common offset of its masses
+is absorbed in the fit. The $E^*$ values quoted in this paper use $Q_\mathrm{med}$ (Table~\ref{tab:opt}), which for
+$^{50}$Ti + $^{249}$Bk lies \QmedMinusWsFour\,MeV above the WS4 value; the beam energies in the tables and files are
+the quantities the prediction refers to. DGFRS and TASCA quote $E^*$ with the masses of Ref.~\cite{MS96}. For
+$^{299}$119 that scale lies \MsOffsetBk\,MeV above $Q_\mathrm{med}$ (the TASCA energy, 281.5\,MeV, gives
+$E^* = 43.2$\,MeV in Ref.~\cite{Khuyagbaatar2020} and \MsTascaQmed\,MeV here), for $^{292}$Lv \MsOffsetLv\,MeV above
+it; equal quoted $E^*$ in different reactions therefore do not mean equal distances from the barrier, and a
+measured outcome is scored at its beam energy. Relative to $^{297}$Og, the heaviest compound nucleus of the calibration, the mass tables
+used for the half-lives differ by \QsigRel\,MeV (standard deviation) in the mass of $^{299}$119. Propagated into the
+prediction, this changes the 68\,\% interval of $\sigma_{3n}$ at $E^*\approx41$\,MeV (thin target) from
+\QThreeNomLo--\QThreeNomHi\ to \QThreeRelLo--\QThreeRelHi\,fb; the full spread of the tables, \QsigAbs\,MeV, would
+widen it to \QThreeAbsLo--\QThreeAbsHi\,fb.
+
+\section{Limitations}
+\label{sec:limits}
+(i)~The prediction extrapolates one unit in $Z_\mathrm{CN}$; a curved trend cannot be excluded.
+(ii)~$P^0$ is an effective normalisation that absorbs the errors of the other factors. The dynamical FBD form of the
+fusion step gives a 3n cross section lower by a factor of \AltRatioThree\ at the 3n maximum and of
+\AltRatioThreeFortyOne\ at $E^*\approx41$\,MeV. This structural uncertainty is not part of
+the quoted intervals.
+(iii)~Below $E^* \approx 30$\,MeV, and for the 2n channel, the calibration rests on few data; left out, the
+\TwoNn\ measured 2n cross sections are under-predicted by a factor of \TwoNfactor\ on average.
+(iv)~The HF and WE forms place the maxima at different energies. The model average contains both with the weights
+given by the data, which give the HF variants a weight of \WeightHF; the quoted values are therefore those of the WE
+form.
+(v)~The shape of the excitation function is not reproduced for $^{50}$Ti + $^{242}$Pu. When the quoted $E^*$ was lowered
+from 41 to 36\,MeV, the measured sum of the channels fell by a factor of about 10~\cite{Oganessian2026}. With these data in
+the calibration, the model gives a ratio $\sigma(36)/\sigma(41)$ of \PuRatio\ and a maximum at $E^* = \PuPeakEstar$\,MeV.
+The predicted optimum energy of $^{50}$Ti + $^{249}$Bk may therefore be too low. Given the \TiShapeN\ $xn$ events
+observed at the two energies, the leave-one-reaction-out predictive ($\sigma(36)/\sigma(41)=\TiShapeR$, 68\,\%:
+\TiShapeRlo--\TiShapeRhi; measured \TiShapeRobs) gives a probability of \TiShapeP\ of at most one event at 36\,MeV.
+A sensitivity variant in which the barrier of $f(E^*)$ rises with the mean fissility, by $x_b$\,MeV per 0.01 of
+$x_m$, does not remove this tension: the data give $x_b=\XbMed$ (68\,\%: $\XbLo$ to $\XbHi$), a change of the mean
+evidence of the WE variants $\Delta\ln\bar Z=\XbDLnZ$
+and a probability of \TiShapePxb. In that variant the 3n maximum of $^{50}$Ti + $^{249}$Bk falls to \XbSigThree\,fb
+at $E^*=\XbEstarThree$\,MeV. At $E^*\approx 41$\,MeV, $\sigma_{3n}$ (\XbSigFortyOne\,fb) and the DGFRS-2
+probability of at least one event in 100 beam-days (\XbPoneFortyOne) do not change.
+Placing the data with the authors' masses (Sec.~\ref{sec:data}) moves the $^{50}$Ti + $^{242}$Pu points to
+$E_\mathrm{cm} = \EplTiEcmHi$ and \EplTiEcmLo\,MeV and raises this probability to \EplTiShapeP, and to
+\EplXbTiShapeP\ together with $x_b$. Measured quasielastic barrier distributions locate the effect. The average
+barrier $B_0$ is \BzeroCa\,MeV for $^{48}$Ca + $^{248}$Cm~\cite{Tanaka2020,Tanaka2022} and \BzeroTi\,MeV for
+$^{50}$Ti + $^{248}$Cm~\cite{Gall2025}, \BassBzeroCa\ and \BassBzeroTi\,MeV below the Bass barrier, so the reference
+of $f(E^*)$ carries over from $^{48}$Ca to $^{50}$Ti. In hot fusion the evaporation-residue maximum lies between the
+side-collision barrier $B_\mathrm{side}$, \BsideRatio\,\% above $B_0$, and 1.5\,\% above it~\cite{Tanaka2022}.
+Scaled with these values, the two $^{50}$Ti + $^{242}$Pu energies lie \TiPuBelowBside\,MeV below $B_\mathrm{side}$
+and \TiPuLowAboveBzero\,MeV above $B_0$: the cross section falls by a factor of 10 between the side-collision and
+the average barrier, which the model, calibrated mostly on $^{48}$Ca data, does not reproduce. For
+$^{50}$Ti + $^{249}$Bk the same scaling gives $E^* = \BsideEstarLo$--\BsideEstarHi\,MeV for the maximum, above the
+3n maximum of the model. This tension is the main reason
+for the recommended energy of $E^* \approx 41$\,MeV (Sec.~\ref{sec:pred}).
+(vi)~When left out, both $^{50}$Ti reactions lie above their predictions, by factors of \TiBiasA\ ($^{242}$Pu) and
+\TiBiasB\ ($^{244}$Pu) in the precision-weighted mean ($z = \TiZA$ and $\TiZB$; combined $z = \TiZ$, one-sided
+$p = \TiZp$). The deviation is not significant, and it points in the direction opposite to the FBD alternative
+of~(ii). If a share $f$ of $\tau^2$ is common to all reactions with the same beam ($f = 0.25$--0.75, without refit
+of the other parameters), the other $^{50}$Ti reactions, including the limits for $^{249}$Cf~\cite{Khuyagbaatar2020}
+and $^{248}$Cm~\cite{Gall2025}, give a $^{50}$Ti offset of only \BeamBtiLo\ to \BeamBtiHi\ in $\log_{10}\sigma$. The
+median target-averaged cross section at $E^*\approx41$\,MeV then rises from \BeamSigBase\ to
+\BeamSigLo--\BeamSigHi\,fb and the DGFRS-2 probability of at least one event in 100 beam-days from \BeamPoneBase\ to
+\BeamPoneLo--\BeamPoneHi; the test still rejects at \BeamNhi\ or more events.
+(vii)~$^{249}$Bk decays into $^{249}$Cf. For a target separated \CfAge\ days before a \CfDays-day irradiation at
+$E^*\approx41$\,MeV, the mean $^{249}$Bk content is \CfBk\,\%, and $^{50}$Ti + $^{249}$Cf ($E^*\approx\CfEstar$\,MeV at
+the same beam energy) contributes \CfFrac\,\% of the expected events, as decay chains of element 120; the probability
+of at least one such event in the DGFRS-2 setting of Sec.~\ref{sec:pred} is \CfPone.
+(viii)~Evaporation channels with charged particles ($pxn$, $\alpha xn$) are not predicted, nor is the rate of random
+correlations, which depends on the detector and belongs to the analysis of the experiment.
+
+\begin{acknowledgments}
+% [Thanks to colleagues and funding, if any, to be added here by the author.]
+The author thanks the authors of CCFULL~\cite{CCFULL}, KEWPIE2~\cite{KEWPIE2}, CATIMA~\cite{CATIMA} and
+dynesty~\cite{Speagle2020}, and of the mass tables used here, for making their codes and tables publicly available.
+The calculations were performed on the computing infrastructure of GSI Helmholtzzentrum f\"ur
+Schwerionenforschung.
+The calculation pipeline and the data compilation were prepared with the assistance of Claude Code (Anthropic;
+model Claude Opus 5.5) under the direction of the author. The author checked the compiled data against the original publications and the results, and takes full responsibility
+for the content of the paper.
+\end{acknowledgments}
+
+\section*{Data and code availability}
+The files of this prediction and the data compilation are deposited with this paper at
+\url{https://doi.org/10.5281/zenodo.25172702}. The code, the test suite, the stored posterior samples and the same
+files are in the repository Element119, \url{https://github.com/hoanghagsi/Element119}, archived at
+\url{https://doi.org/10.5281/zenodo.25172608}.
+
+\begin{thebibliography}{99}
+\bibitem{Khuyagbaatar2020} J. Khuyagbaatar \textit{et al.}, Phys. Rev. C \textbf{102}, 064602 (2020).
+\bibitem{Gates2024} J. M. Gates \textit{et al.}, Phys. Rev. Lett. \textbf{133}, 172502 (2024).
+\bibitem{Oganessian2025} Yu. Ts. Oganessian \textit{et al.}, Phys. Rev. C \textbf{112}, 014603 (2025).
+\bibitem{JINR2026a} JINR, ``63rd PAC NP meeting: towards element 119 and new neutron source'', news of 25 June 2026,
+\url{https://www.jinr.ru/posts/63rd-pac-np-meeting-towards-element-119-and-new-neutron-source/}.
+\bibitem{JINR2026b} JINR weekly \textit{Dubna}, No.~28 (2 July 2026),
+\url{http://jinrmag.jinr.ru/eng/2026/28/nb28.html}.
+\bibitem{CCFULL} K. Hagino, N. Rowley, and A. T. Kruppa, Comput. Phys. Commun. \textbf{123}, 143 (1999).
+\bibitem{AkyuzWinther} \"O. Aky\"uz and A. Winther, in \textit{Nuclear Structure and Heavy-Ion Collisions},
+Proc. Int. School of Physics ``Enrico Fermi'', Course LXXVII, edited by R. A. Broglia, R. A. Ricci, and C. H. Dasso
+(North-Holland, Amsterdam, 1981), p.~491.
+\bibitem{Swiatecki2005} W. J. \'Swi\c{a}tecki, K. Siwek-Wilczy\'nska, and J. Wilczy\'nski, Phys. Rev. C
+\textbf{71}, 014602 (2005).
+\bibitem{KEWPIE2} H. L\"u, A. Marchix, Y. Abe, and D. Boilley, Comput. Phys. Commun. \textbf{200}, 381 (2016).
+\bibitem{FRDM1995} P. M\"oller, J. R. Nix, W. D. Myers, and W. J. Swiatecki, At. Data Nucl. Data Tables \textbf{59},
+185 (1995).
+\bibitem{Myers1999} W. D. Myers and W. J. \'Swi\c{a}tecki, Phys. Rev. C \textbf{60}, 014606 (1999).
+\bibitem{KTUY} H. Koura \textit{et al.}, Prog. Theor. Phys. \textbf{113}, 305 (2005).
+\bibitem{WS4} N. Wang \textit{et al.}, Phys. Lett. B \textbf{734}, 215 (2014).
+\bibitem{BFWS4} N. Wang and M. Liu, Chin. Phys. C \textbf{48}, 094103 (2024).
+\bibitem{WE} V. F. Weisskopf and D. H. Ewing, Phys. Rev. \textbf{57}, 472 (1940).
+\bibitem{HF} W. Hauser and H. Feshbach, Phys. Rev. \textbf{87}, 366 (1952).
+\bibitem{Zagrebaev2008} V. Zagrebaev and W. Greiner, Phys. Rev. C \textbf{78}, 034610 (2008).
+\bibitem{Bass1980} R. Bass, in \textit{Deep-Inelastic and Fusion Reactions with Heavy Ions}, Lecture Notes in Physics
+Vol.~117 (Springer, Berlin, 1980), p.~281.
+\bibitem{Yanez2013} R. Yanez, W. Loveland, J. S. Barrett, L. Yao, B. B. Back, S. Zhu, and T. L. Khoo, Phys. Rev. C
+\textbf{88}, 014606 (2013).
+\bibitem{Cap2022} T. Cap, M. Kowal, and K. Siwek-Wilczy\'nska, Eur. Phys. J. A \textbf{58}, 231 (2022).
+\bibitem{Hagino2018} K. Hagino, Phys. Rev. C \textbf{98}, 014607 (2018).
+\bibitem{Oganessian2026} Yu. Ts. Oganessian \textit{et al.}, Phys. Rev. C \textbf{113}, 014614 (2026).
+\bibitem{MS96} W. D. Myers and W. J. \'Swi\c{a}tecki, Nucl. Phys. A \textbf{601}, 141 (1996).
+\bibitem{Skilling2006} J. Skilling, Bayesian Anal. \textbf{1}, 833 (2006).
+\bibitem{Speagle2020} J. S. Speagle, Mon. Not. R. Astron. Soc. \textbf{493}, 3132 (2020).
+\bibitem{Hoeting1999} J. A. Hoeting, D. Madigan, A. E. Raftery, and C. T. Volinsky, Stat. Sci. \textbf{14}, 382
+(1999).
+\bibitem{CATIMA} A. Prochazka, CATIMA, a library for energy loss of ions in matter based on the physics of ATIMA,
+\url{https://github.com/hrosiak/catima}.
+\bibitem{Cap2026} K. Morimoto \textit{et al.}, submitted to J. Phys. Soc. Jpn., as quoted by T. Cap, talk at GANIL
+(September 2026), \url{https://indico.in2p3.fr/event/37719/contributions/175572/}.
+\bibitem{Tanaka2022} M. Tanaka \textit{et al.}, J. Phys. Soc. Jpn. \textbf{91}, 084201 (2022).
+\bibitem{Wang2026} N. Wang, Y. J. Duan, and H. Yao, arXiv:2610.24444 [nucl-th] (2026).
+\bibitem{Kayumov2026} B. Kayumov, arXiv:2611.13953 [nucl-th] (2026).
+\bibitem{NUBASE2020} F. G. Kondev, M. Wang, W. J. Huang, S. Naimi, and G. Audi, Chin. Phys. C \textbf{45}, 030001
+(2021).
+\bibitem{Oganessian2022} Yu. Ts. Oganessian \textit{et al.}, Phys. Rev. C \textbf{106}, 024612 (2022);
+\textbf{106}, L031301 (2022); \textbf{106}, 064306 (2022).
+\bibitem{FRDM2012} P. M\"oller, A. J. Sierk, T. Ichikawa, and H. Sagawa, At. Data Nucl. Data Tables
+\textbf{109--110}, 1 (2016).
+\bibitem{HFB31} S. Goriely, N. Chamel, and J. M. Pearson, Phys. Rev. C \textbf{93}, 034337 (2016).
+\bibitem{BSkG3} G. Grams, W. Ryssens, G. Scamps, S. Goriely, and N. Chamel, Eur. Phys. J. A \textbf{59}, 270 (2023).
+\bibitem{UDL} C. Qi, F. R. Xu, R. J. Liotta, and R. Wyss, Phys. Rev. Lett. \textbf{103}, 072501 (2009).
+\bibitem{Zdeb2013} A. Zdeb, M. Warda, and K. Pomorski, Phys. Rev. C \textbf{87}, 024308 (2013).
+\bibitem{Cwiok1987} S. \'Cwiok, J. Dudek, W. Nazarewicz, J. Skalski, and T. Werner, Comput. Phys. Commun. \textbf{46},
+379 (1987).
+\bibitem{GM1958} C. J. Gallagher and S. A. Moszkowski, Phys. Rev. \textbf{111}, 1282 (1958).
+\bibitem{Chasman1997} R. R. Chasman and I. Ahmad, Phys. Lett. B \textbf{392}, 255 (1997).
+\bibitem{Nordheim1950} L. W. Nordheim, Phys. Rev. \textbf{78}, 294 (1950).
+\bibitem{Tanaka2020} T. Tanaka \textit{et al.}, Phys. Rev. Lett. \textbf{124}, 052502 (2020).
+\bibitem{Gall2025} B. J.-P. Gall \textit{et al.}, J. Phys. Soc. Jpn. \textbf{94}, 094201 (2025).
+\end{thebibliography}
+
+\end{document}

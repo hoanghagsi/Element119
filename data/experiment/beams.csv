@@ -1,0 +1,19 @@
+facility,beam,I_pmua,status,source
+DGFRS-2,48Ca,6.5,published,FLNR news 2022 (238U+48Ca at 6.5 pmuA); >8 pmuA quoted in Karpov talk Nov 2025
+DGFRS-2,50Ti,2.0,published,"Karpov talk 10 Mar 2026: 50Ti9+ <= 2 pmuA on target (MIVOC)"
+DGFRS-2,54Cr,2.0,assumed,"not published; dose 7.2e19 in 238U+54Cr (TASCA25 talk) is consistent with ~2 pmuA over ~2 months"
+DGFRS-2,51V,1.0,assumed,no published DC-280 51V intensity
+DGFRS-2,55Mn,1.0,assumed,no published DC-280 55Mn intensity
+DGFRS-2,58Fe,1.0,assumed,no published DC-280 58Fe intensity
+BGS,50Ti,0.96,published,"Gates et al. PRL 133 172502 (2024): ~6e12 pps at cyclotron exit"
+BGS,48Ca,0.96,assumed,same order as 50Ti
+BGS,51V,0.96,assumed,same order as 50Ti (VENUS)
+BGS,54Cr,0.96,assumed,same order as 50Ti (VENUS)
+BGS,55Mn,0.96,assumed,same order as 50Ti (VENUS)
+BGS,58Fe,0.96,assumed,same order as 50Ti (VENUS)
+SHANS2,48Ca,1.5,published,"Zhang talk 2026: highest 48Ca14+ 1.5 pmuA (2022-2025)"
+SHANS2,54Cr,1.0,published,"Zhang talk 2026: 243Am target ~1 pmuA 54Cr for 83 days; 2.0 pmuA on 238U (CPC 50 064001)"
+SHANS2,55Mn,2.0,published,"Zhang talk 2026: highest 55Mn17+ 2 pmuA"
+SHANS2,50Ti,1.0,assumed,no published CAFE2 50Ti intensity
+SHANS2,51V,1.0,assumed,no published CAFE2 51V intensity
+SHANS2,58Fe,1.0,assumed,no published CAFE2 58Fe intensity

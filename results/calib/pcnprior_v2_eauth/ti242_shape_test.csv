@@ -1,0 +1,3 @@
+variant,evap,channel,R_med,R16,R84,R2p5,R97p5,R_obs,p_value,P_R_below_obs
+pcnprior_v2_eauth,WE,sum xn,1.2683,0.87724,1.8403,0.5618,3.211,0.1,0.016323,0.00033331
+pcnprior_v2_eauth,WE,3n,1.5521,1.0885,2.2724,0.67554,3.937,0.16875,0.062765,0

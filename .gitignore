@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+
+# third-party inputs fetched by scripts/fetch_external.py (not redistributed)
+/data/ame2020/
+/data/mass_models/
+/data/kewpie_tables/
+/tools/
+*.mismatch
+
+# outputs of the physics stages when rerun locally (Tier 3)
+/results/physics/ccfull/
+/results/physics/kewpie2/
+/results/physics/target_eloss_*.csv
+
+# LaTeX by-products
+paper/**/*.aux
+paper/**/*.log
+paper/**/*.out
+paper/**/*.bbl
+paper/**/*.blg
+paper/**/*.synctex.gz
+paper/**/main.pdf
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

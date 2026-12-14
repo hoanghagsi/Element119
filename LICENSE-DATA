@@ -1,0 +1,16 @@
+Data and results licence
+
+The data compiled for this work (data/exp_xs, data/experiment), the stored results (results/), the frozen
+prediction and the paper source (paper/) are licensed under the Creative Commons Attribution 4.0 International
+licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Hong-Ha Nguyen
+
+You may share and adapt the material for any purpose, provided that you give appropriate credit (cite the paper and
+this repository, see CITATION.cff), provide a link to the licence and indicate if changes were made.
+
+Not covered by this licence:
+- the measured cross sections themselves, which belong to the experiments cited in the `reference` and `doi`
+  columns of data/exp_xs/she_xs.csv (cite those publications);
+- third-party tables and codes fetched by scripts/fetch_external.py (data/external/SOURCES.tsv), which remain under
+  the terms of their providers (KEWPIE2: GNU GPL v3).
